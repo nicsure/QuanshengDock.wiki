@@ -28,3 +28,13 @@ As previously mentioned you can just use a programming cable alone without any a
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
 
 ![WiringOverview2](https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c)
+
+* Alternative to Hardware Configuration
+
+The microphone has an earplug at the bottom.
+
+The radio audio also comes from there. You do have 2 cables to your microphone, but it is just as easy to make.
+
+Possibly add a resistor internally and possibly also a capacitor due to DC voltage from the UVK5(8) on the audio-signal
+
+![Alternative to Hardware Configuration](https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40)
