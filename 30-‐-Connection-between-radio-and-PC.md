@@ -15,7 +15,6 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 
 ![WiringSchematic](https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75)
 ![Settings](https://github.com/nicsure/QuanshengDock/assets/148579604/2c1c5649-3b60-45e2-b765-b7cf08cc5a8d)
-[README (1).md](https://github.com/nicsure/QuanshengDock/files/13999042/README.1.md)
 
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
