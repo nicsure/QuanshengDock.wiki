@@ -12,6 +12,12 @@ and _`suggest to subscribe there`_
 
 ![Video-s dd 20-1-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/f8073a0b-86eb-4a48-b35d-ecb4a7b795ed)
 
+# Translations
+
+The Wiki can be translated into other languages using Google translate. Two languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
+
+* [POLSKIE TŁUMACZENIE / Polish translation](https://github.com/nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
+* [Nederlandse vertaling / Dutch translation](https://github.com/nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
 
 # Disclaimer
 This is all a hobby. Also maintaining and updating the Wiki.
