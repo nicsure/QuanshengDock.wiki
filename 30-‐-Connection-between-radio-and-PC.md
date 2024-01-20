@@ -56,7 +56,7 @@ The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interfe
 Provides the combined function of programming cable and sound card in one
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
-<img align="mid" width="1000" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
+<img align="mid" width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
 
 See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
