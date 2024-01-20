@@ -9,7 +9,7 @@ The radio has a memory limit of 60Kb, the PC does not.
 The radio firmware is based on EGZumer firmware with customized functions.
 The radio continuously listens to commands via the programming cable and responds and continuously transmits the status such as the screen information.
 
-## The sound and control connections
+## The sound- and control-connections
 ### Via the programming cable (TX & RX data)
 * tells the radio continuously what the information on the screen is
 * the radio listens to instructions given from the PC
