@@ -1,9 +1,9 @@
-## The sound- and control-connections
-### Via the programming cable (TX & RX data)
+# The sound- and control-connections
+## Via the programming cable (TX & RX data)
 * tells the radio continuously what the information on the screen is
 * the radio listens to instructions given from the PC
 
-### The sound
+## The sound
 In parallel, the Microphone and Speaker are connected to the PC (as Line-In and Line-out)
 
 # Hardware Requirements
