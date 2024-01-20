@@ -1,0 +1,1 @@
+The functionality of Dock will be explained here
