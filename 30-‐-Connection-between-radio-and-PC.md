@@ -19,9 +19,13 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 - Connect the inner wires together and then connect this combined wire to the other side of the resistor.
 - Connect both sides of the tail grounds (outer shield) back together and connect those to the patch cable's outer shield.
 - Connect the tail's TX data lines back together.
-![WiringMod2](https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d)
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d">
+</p>
 
-![WiringSchematic](https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75)
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75">
+</p>
 
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
@@ -35,7 +39,9 @@ As previously mentioned you can just use a programming cable alone without any a
 - Plug both Y adapter's jacks into the radio.
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
 
-![WiringOverview2](https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c)
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c">
+</p>
 
 # Options for connectivity that are being investigated
 
@@ -56,7 +62,6 @@ The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interfe
 Provides the combined function of programming cable and sound card in one
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
-<img align="center" width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
 <p align="center">
   <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
 </p>
