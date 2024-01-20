@@ -1,7 +1,7 @@
 # The sound- and control-connections
 ## Via the programming cable (TX & RX data)
-* tells the radio continuously what the information on the screen is
-* the radio listens to instructions given from the PC
+* the radio _tells _continuously the _information on the radio screen_
+* the radio _listens _continuously to _instructions given from the PC_
 
 ## The sound
 In parallel, the Microphone and Speaker are connected to the PC (as Line-In and Line-out)
@@ -50,11 +50,18 @@ Possibly add a resistor internally and possibly also a capacitor due to DC volta
 ![Alternative to Hardware Configuration](https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40)
 
 ## Better HF shielding of Y-cable
+The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interference.
 
 ## AIOC cable
-provides the combined function of programming cable and sound card in one
+Provides the combined function of programming cable and sound card in one
+In Settings the soundcard can be activated and heard via Enabled Passthrough
+
+![AIOC active in Settings](https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02)
+
+See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
 ## Bluetooth
+First experiments ....
 
 ## ...
 
