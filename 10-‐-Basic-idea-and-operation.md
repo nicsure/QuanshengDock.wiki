@@ -1,8 +1,9 @@
 The idea of QS-Dock is to transfer control from radio keys to the PC
 
-# PC-programma- QS-Dock
+# PC programma QS-Dock
 The PC runs a program with a graphical interface that is divided into various functions to operate the radio.
 This offers many more functional options because you can now use a mouse and PC keyboard
+The radio has a memory limit of 60Kb, the PC does not.
 
 # The radio firmware
 The radio firmware is based on EGZumer firmware with customized functions.
