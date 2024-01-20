@@ -5,7 +5,9 @@ To be populated in due course.
 
 # First impression... 
 
-Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos)
+Suggest to [watch this video first](https://www.youtube.com/watch?v=UwTz5wricmY). 
+
+and for all actual info see all the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos)
 
 and _`suggest to subscribe there`_
 
