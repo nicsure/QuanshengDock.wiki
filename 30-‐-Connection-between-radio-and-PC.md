@@ -29,7 +29,7 @@ As previously mentioned you can just use a programming cable alone without any a
 
 ![WiringOverview2](https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c)
 
-* Alternative to Hardware Configuration
+## Alternative to Hardware Configuration
 
 The microphone has an earplug at the bottom.
 
