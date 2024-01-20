@@ -18,41 +18,7 @@ _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 # **Quansheng Dock** V 0.31.1q
 - Requires firmware 0.28.1q XVFO will not function without it.
 
-A WPF Windows app that allows remote operation of the Quansheng UV-K5 (and equivalent) hand-held radios via the programming cable.
-- If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. If this happens open up your settings and change "F Stretch" to a value around 0.20
 
-**WARNING** :
-**After some unfortunate incidents by users I'm going to put this warning and disclaimer up. DO NOT attempt to transmit without the proper precautions in place. Transmitting 5W of RF energy centimetres away from a PC can LITERALLY destroy it, it's almost like an EMP at that distance. Get your antenna away from the PC.**
-
-**Features**
-- Enhanced preset/channel scanner.
-- Hardware level VFO (experimental)
-- Enhanced LCD display cloning. Font and color selection.
-- Channel Editor with ability to adjust multiple channels simultaneously.
-- RepeaterBook Integration.
-- Spectrum Analyzer with monitor mode.
-- Waterfall display.
-- Audio passthrough.
-
-**Recent Changes**
-- Preset selector wheel
-- Watch and Respond feature
-- Mutiple VFOs A, B, C and D added
-- Mouse wheel changes XVFO freq by set step when pointer is over jog wheel.
-- Individual digit adjustment with mouse wheel
-- XVFO Scanner facelift
-- XVFO preset scanner (very early design, functional but ugly. Just like me)
-- Fixed two erroneous DCS codes
-- Added Ultra Wide and Ultra Low bandwidth settings, not sure how useful they'll be though. (XVFO)
-- Fixed bug in channel editor preventing entry of negative offset frequency.
-- Auto Squelch (XVFO).
-- Channel import to XVFO Presets.
-- Mic Gain (XVFO).
-- RX CTCSS/DCS Implemented (XVFO).
-- XVFO TX implemented as well as other features.
-
-**TO DO**
-- Plenty
 
 **Download**
 : A pre-compiled release is available here
