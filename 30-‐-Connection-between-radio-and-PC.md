@@ -57,6 +57,9 @@ Provides the combined function of programming cable and sound card in one
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
 <img align="center" width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
+</p>
 
 See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
