@@ -53,7 +53,9 @@ The radio audio also comes from there. You do have 2 cables to your microphone, 
 
 Possibly add a resistor internally and possibly also a capacitor due to DC voltage from the UVK5(8) on the audio-signal
 
-![Alternative to Hardware Configuration](https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40)
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40">
+</p>
 
 ## Better HF shielding of Y-cable
 The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interference.
