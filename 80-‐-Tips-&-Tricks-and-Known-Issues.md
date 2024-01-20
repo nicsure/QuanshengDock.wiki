@@ -17,7 +17,7 @@ so you can easily connect the external antenna cable to the radio
 
 ![BNC-to-PL](https://github.com/nicsure/QuanshengDock/assets/148579604/6af4e626-8f83-48a7-82e3-5b30c2bfc3d3)
 
-## converter cable
+## Converter cable
 An other suggestion is this converter cable
 ![SMA-PL](https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87)
 
