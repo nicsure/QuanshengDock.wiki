@@ -1,4 +1,4 @@
-# First impression - made bij Nicsure
+# First impression - Nicsure
 
 Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos)
 
