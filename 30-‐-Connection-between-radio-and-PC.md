@@ -1,3 +1,12 @@
+## The sound- and control-connections
+### Via the programming cable (TX & RX data)
+* tells the radio continuously what the information on the screen is
+* the radio listens to instructions given from the PC
+
+### The sound
+In parallel, the Microphone and Speaker are connected to the PC (as Line-In and Line-out)
+
+
 # Hardware Requirements
 
 The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
@@ -29,7 +38,9 @@ As previously mentioned you can just use a programming cable alone without any a
 
 ![WiringOverview2](https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c)
 
-## Alternative to Hardware Configuration
+# Options for connectivity that are being investigated
+
+## Alternative wiring of Hardware Configuration
 
 The microphone has an earplug at the bottom.
 
@@ -38,3 +49,14 @@ The radio audio also comes from there. You do have 2 cables to your microphone, 
 Possibly add a resistor internally and possibly also a capacitor due to DC voltage from the UVK5(8) on the audio-signal
 
 ![Alternative to Hardware Configuration](https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40)
+
+## Better HF shielding of Y-cable
+
+## AIOC cable
+provides the combined function of programming cable and sound card in one
+
+## Bluetooth
+
+## ?
+
+
