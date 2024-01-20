@@ -12,4 +12,6 @@ and _`suggest to subscribe there`_
 # Universal talk about
 [Tech Minds](https://www.youtube.com/watch?v=KbEFBB1haY4)
 
-#Next
+[Ham tech](https://www.youtube.com/watch?v=H3ERg-r9sSk)
+
+# Next
