@@ -10,12 +10,10 @@ Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nics
 and _`suggest to subscribe there`_
 
 
-
 ![Video-s dd 20-1-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/f8073a0b-86eb-4a48-b35d-ecb4a7b795ed)
 
 
-
-## Disclaimer
+# Disclaimer
 This is all a hobby. Also maintaining and updating the Wiki.
 
 QS-Dock is a hobby project. A fun and voluntary job to create great functionality with the radio in combination with your PC.
