@@ -6,7 +6,6 @@
 ### The sound
 In parallel, the Microphone and Speaker are connected to the PC (as Line-In and Line-out)
 
-
 # Hardware Requirements
 
 The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
@@ -57,6 +56,6 @@ provides the combined function of programming cable and sound card in one
 
 ## Bluetooth
 
-## ?
+## ...
 
 
