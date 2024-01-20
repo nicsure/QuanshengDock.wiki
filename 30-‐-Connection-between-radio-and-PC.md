@@ -1,5 +1,7 @@
-**Hardware Requirements**
-: The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
+# Hardware Requirements
+
+The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
+
 In order to hear the audio you'll need to make a simple wiring harness. I made mine from 2.5mm/3.5mm stereo Y cable adapters, a 47k resistor and a 3.5mm stereo patch cable.
 - Cut one of the tails of the 2.5mm adapter in half and isolate the inner conductors on both sides, there will be three, An outer shield which is ground, and two wires, one of which carries the audio and the other carries the serial TX.
 - Determine which of these is the audio. It is the wire connecting to the tip (end) of the 2.5mm jack plug, you can use a multi-meter in continuity mode to do this.
@@ -9,17 +11,22 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 - Connect the inner wires together and then connect this combined wire to the other side of the resistor.
 - Connect both sides of the tail grounds (outer shield) back together and connect those to the patch cable's outer shield.
 - Connect the tail's TX data lines back together.
-![](./WiringMod2.png)
-![](./WiringSchematic.png)
+![WiringMod2](https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d)
+
+![WiringSchematic](https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75)
+![Settings](https://github.com/nicsure/QuanshengDock/assets/148579604/2c1c5649-3b60-45e2-b765-b7cf08cc5a8d)
+[README (1).md](https://github.com/nicsure/QuanshengDock/files/13999042/README.1.md)
+
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
 
-**Hardware Configuration**
-: As previously mentioned you can just use a programming cable alone without any audio, but if you're using the wiring harness
+# Hardware Configuration
+As previously mentioned you can just use a programming cable alone without any audio, but if you're using the wiring harness
 - plug the programming cable's 3.5mm jack into either of the 3.5mm Y cable's tails.
 - The programming cable's 2.5mm jack should be plugged into the **UNMODIFIED** tail of the 2.5mm Y adapter.
 - The microphone's 2.5mm jack should be plugged into the **MODIFIED** tail.
 - Plug the microphone's 3.5mm jack into the remaining tail.
 - Plug both Y adapter's jacks into the radio.
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
-![](./WiringOverview2.png)
+
+![WiringOverview2](https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c)
