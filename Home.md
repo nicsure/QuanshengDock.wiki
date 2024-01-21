@@ -1,7 +1,26 @@
-Welcome to the QuanshengDock wiki!
+<img align="left" width="250" src="https://github.com/nicsure/QuanshengDock/assets/148579604/c1f5579e-75d4-4153-a9f0-7f030ee9485e">
 
-To be populated in due course.
+<br>
 
+<br>
+
+# Welcome to the QuanshengDock Wiki!
+
+<br>
+
+**WIKI is under construction.** _Feel free to read along_
+
+<br>
+
+<br>
+
+
+The purpose of this Wiki is an Online manual for the Quansheng-Dock (QS-Dock)
+
+This _manual_ is located at [github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/nicsure/QuanshengDock/wiki)](https://github.com/nicsure/QuanshengDock/wiki)
+
+
+****************************************
 
 # First impression... 
 
