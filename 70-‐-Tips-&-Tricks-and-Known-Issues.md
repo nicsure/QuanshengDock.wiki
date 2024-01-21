@@ -28,7 +28,7 @@ Solution is to STOP the communication
 
 ## Use and SMA-female to BNC-female connector/adapter
 
-<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a73976a-241d-4355-9037-a92f157fc32b" hspace="40" >
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a73976a-241d-4355-9037-a92f157fc32b" hspace="40" >
 
 * so you can easily connect the external antenna cable to the radio
 
@@ -36,11 +36,11 @@ Solution is to STOP the communication
 
 * extra option is to extend that to PL256 with is adapter
 
-<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6af4e626-8f83-48a7-82e3-5b30c2bfc3d3" hspace="40" >
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6af4e626-8f83-48a7-82e3-5b30c2bfc3d3" hspace="40" >
 
 ## Converter cable
 An other suggestion is this converter cable
 
-<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87" hspace="40" >
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87" hspace="40" >
 
 
