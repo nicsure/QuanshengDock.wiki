@@ -33,9 +33,7 @@ This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](http
 
 Suggest to [watch this video first](https://www.youtube.com/watch?v=UwTz5wricmY). 
 
-and for all actual info see all the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos)
-
-and _`suggest to subscribe there`_
+and for all actual info see all the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_
 
 
 ![Video-s dd 20-1-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/f8073a0b-86eb-4a48-b35d-ecb4a7b795ed)
