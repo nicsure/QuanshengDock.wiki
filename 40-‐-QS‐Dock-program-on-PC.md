@@ -28,6 +28,13 @@ Select Settings - Left below =>
 
 <img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9749b982-b96c-4f0e-acf8-acf3fd9ea5fd" hspace="40" >
 
+In Settings there is a Youtube URL on the bottom line.
+When pressed, it turn RED and it copies the URl the clipboard.  
+
+<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/ecbfbc11-9a80-468c-82ef-7e03fde6d964" hspace="40" >
+
+Workaround.... [See the Youtube links on the Wiki](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
+
 # PTT is default blocked
 
 First UNLOCK PTT by pressing TX
