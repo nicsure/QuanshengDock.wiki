@@ -19,10 +19,20 @@ It requires .NET als a "driver" to make this nice graphical interface on the PC.
 - If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. If this happens open up your settings and change "F Stretch" to a value around 0.20
 
 # Initial screen
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9bce9f75-aeb3-4d6c-9c52-f4b5f9058249c">
+</p>
+
 
 # Settings
+<p align="center">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/b8ee50c4-c774-48bc-b923-475876befacc">
+</p>
 
 # And all the other functionality
+
+First UNLOCK PTT
+![Uploading Unlock TX and Press PTT.JPG…]()
 
 
 # What's all included in the QS-Dock program
@@ -53,6 +63,8 @@ It requires .NET als a "driver" to make this nice graphical interface on the PC.
 - Mic Gain (XVFO).
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features.
+
+
 
 More info on page [50 - Specific-Functions-explained](https://github.com/nicsure/QuanshengDock/wiki/50-%E2%80%90-Specific-Functions-explained)
 
