@@ -1,5 +1,5 @@
 # Connections for Control and Sound
-## Radio-control
+## Radio control
 with the **_programming cable_** (TX & RX data)
 * the radio _tells_ continuously the _information on the radio screen_
 * the radio _listens_ continuously to _instructions given from the PC_
