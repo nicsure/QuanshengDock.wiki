@@ -24,7 +24,7 @@ It requires .NET als a "driver" to make this nice graphical interface on the PC.
 # Settings
 
 Select Settings - Left below =>
-<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2d18192f-c3fb-4ec2-817e-96d7ef45aa11" hspace="40" >
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2d18192f-c3fb-4ec2-817e-96d7ef45aa11" hspace="20" >
 
 <img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9749b982-b96c-4f0e-acf8-acf3fd9ea5fd" hspace="40" >
 
