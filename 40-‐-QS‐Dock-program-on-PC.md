@@ -20,22 +20,22 @@ It requires .NET als a "driver" to make this nice graphical interface on the PC.
 
 # Initial screen
 <p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9bce9f75-aeb3-4d6c-9c52-f4b5f9058249c">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/06d44418-74f1-4da7-ac8d-e0f31f8b09d4">
 </p>
 
 
 # Settings
 <p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/b8ee50c4-c774-48bc-b923-475876befacc">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9749b982-b96c-4f0e-acf8-acf3fd9ea5fd">
 </p>
+
 
 # And all the other functionality
 
 First UNLOCK PTT
 <p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8bde48de-6ec8-4881-8e0c-df9bd1d418e2">
+  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/69dccae3-98fb-4e38-a67a-4b42dac381ac">
 </p>
-
 
 # What's all included in the QS-Dock program
 
