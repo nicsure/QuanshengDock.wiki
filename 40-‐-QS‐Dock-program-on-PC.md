@@ -19,29 +19,21 @@ It requires .NET als a "driver" to make this nice graphical interface on the PC.
 - If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. If this happens open up your settings and change "F Stretch" to a value around 0.20
 
 # Initial screen
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/06d44418-74f1-4da7-ac8d-e0f31f8b09d4">
-</p>
-
+<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/06d44418-74f1-4da7-ac8d-e0f31f8b09d4" hspace="40" >
 
 # Settings
 
 Select Settings - Link below
-<p align="center">
-  <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2d18192f-c3fb-4ec2-817e-96d7ef45aa11">
-</p>
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2d18192f-c3fb-4ec2-817e-96d7ef45aa11" hspace="40" >
 
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9749b982-b96c-4f0e-acf8-acf3fd9ea5fd">
-</p>
-
+<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9749b982-b96c-4f0e-acf8-acf3fd9ea5fd" hspace="40" >
 
 # And all the other functionality
 
 First UNLOCK PTT
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/69dccae3-98fb-4e38-a67a-4b42dac381ac">
-</p>
+<img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/69dccae3-98fb-4e38-a67a-4b42dac381ac" hspace="40" >
+
+Now when you press PTT, the radio will display **TX DISABLE** because _transmission is blocked on that frequency_.
 
 # What's all included in the QS-Dock program
 
