@@ -6,7 +6,7 @@
 
 <br>
 
-# Welcome to the QuanshengDock Wiki!
+# Welcome to the QuanshengDock Wiki
 
 <br>
 
