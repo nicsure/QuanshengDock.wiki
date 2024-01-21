@@ -4,6 +4,8 @@
 
 <br>
 
+<br>
+
 # Welcome to the QuanshengDock Wiki!
 
 <br>
@@ -15,9 +17,14 @@
 <br>
 
 
+<br>
+
+<br>
+
+
 The purpose of this Wiki is an Online manual for the Quansheng-Dock (QS-Dock)
 
-This _manual_ is located at [github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/nicsure/QuanshengDock/wiki)](https://github.com/nicsure/QuanshengDock/wiki)
+This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
 
 ****************************************
