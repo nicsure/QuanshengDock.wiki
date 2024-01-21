@@ -2,8 +2,9 @@
 > After some unfortunate incidents by users I'm going to put this warning and disclaimer up. 
 > DO NOT attempt to transmit without the proper precautions in place. 
 > Transmitting 5W of RF energy centimetres away from a PC can LITERALLY destroy it, it's almost like an EMP at that distance. 
-> 
+>
 > Get your antenna away from the PC by [using an external antenna](https://github.com/nicsure/QuanshengDock/wiki/70-%E2%80%90-Tips-%26-Tricks-and-Known-Issues/_edit#suggest-to-use-an-external-antenna)
+
 
 <br>
 
@@ -25,6 +26,9 @@ Solution is to STOP the communication
 <br>
 
 # Suggest to use an external antenna
+> [!NOTE]
+> **HF interference**: Almost all TX problems are going to be down to RF energy from the radio clobbering your PC, your programming cable or any related hardware. The majority are issues with the programming cable, it gets hammered by RFi and either starts sending garbage data to and from the radio or cuts out altogether leaving the software in a state where it is no longer controlling it which both cause all sorts of random events.
+>
 
 ## Use and SMA-female to BNC-female connector/adapter
 
