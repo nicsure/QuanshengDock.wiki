@@ -1,13 +1,13 @@
-# The sound- and control-connections
-## Via the programming cable (TX & RX data)
-* the radio _tells _continuously the _information on the radio screen_
-* the radio _listens _continuously to _instructions given from the PC_
+# Connections for Control and Sound
+## Radio-control
+with the **_programming cable_** (TX & RX data)
+* the radio _tells_ continuously the _information on the radio screen_
+* the radio _listens_ continuously to _instructions given from the PC_
 
-## The sound
+## Sound
 In parallel, the Microphone and Speaker are connected to the PC (as Line-In and Line-out)
 
 # Hardware Requirements
-
 The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
 
 In order to hear the audio you'll need to make a simple wiring harness. I made mine from 2.5mm/3.5mm stereo Y cable adapters, a 47k resistor and a 3.5mm stereo patch cable.
