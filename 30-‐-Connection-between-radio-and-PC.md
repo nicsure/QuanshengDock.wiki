@@ -19,13 +19,10 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 - Connect the inner wires together and then connect this combined wire to the other side of the resistor.
 - Connect both sides of the tail grounds (outer shield) back together and connect those to the patch cable's outer shield.
 - Connect the tail's TX data lines back together.
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d">
-</p>
 
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75">
-</p>
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d" hspace="40" >
+
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75" hspace="40" >
 
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
@@ -39,9 +36,7 @@ As previously mentioned you can just use a programming cable alone without any a
 - Plug both Y adapter's jacks into the radio.
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
 
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c">
-</p>
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c" hspace="40" >
 
 # Options for connectivity that are being investigated
 
@@ -53,20 +48,19 @@ The radio audio also comes from there. You do have 2 cables to your microphone, 
 
 Possibly add a resistor internally and possibly also a capacitor due to DC voltage from the UVK5(8) on the audio-signal
 
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40">
-</p>
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="40" >
 
 ## Better HF shielding of Y-cable
 The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interference.
 
 ## AIOC cable
-Provides the combined function of programming cable and sound card in one
+Provides the combined function of **_programming cable_** and _**sound card**_ in one
+
+More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIOC)
+
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
-<p align="center">
-  <img width="750" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02">
-</p>
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
 
 See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
