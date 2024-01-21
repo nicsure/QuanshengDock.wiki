@@ -23,7 +23,9 @@ Solution is to STOP the communication
 
 <img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a73976a-241d-4355-9037-a92f157fc32b" hspace="40" >
 
-so you can easily connect the external antenna cable to the radio
+* so you can easily connect the external antenna cable to the radio
+
+<br>
 
 * extra option is to extend that to PL256 with is adapter
 
