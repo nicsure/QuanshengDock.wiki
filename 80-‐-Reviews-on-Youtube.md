@@ -9,6 +9,8 @@ and _`suggest to subscribe there`_
 # AIOC works fine with QS-Dock
 [Ham Radio DX](https://www.youtube.com/watch?v=vgVocQpSF7s)
 
+[![Watch the video](https://youtu.be/vgVocQpSF7s/default.jpg)](https://youtu.be/vgVocQpSF7s)
+
 # Universal talk about
 [Tech Minds](https://www.youtube.com/watch?v=KbEFBB1haY4)
 
