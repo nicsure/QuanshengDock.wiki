@@ -1,7 +1,14 @@
 > [!WARNING]
 > After some unfortunate incidents by users I'm going to put this warning and disclaimer up. 
 > DO NOT attempt to transmit without the proper precautions in place. 
-> Transmitting 5W of RF energy centimetres away from a PC can LITERALLY destroy it, it's almost like an EMP at that distance. Get your antenna away from the PC.
+> Transmitting 5W of RF energy centimetres away from a PC can LITERALLY destroy it, it's almost like an EMP at that distance. 
+> 
+> Get your antenna away from the PC by [using an external antenna](https://github.com/nicsure/QuanshengDock/wiki/70-%E2%80%90-Tips-%26-Tricks-and-Known-Issues/_edit#suggest-to-use-an-external-antenna)
+
+<br>
+
+# HUGE text on the LCD screen in QS-Dock
+If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. **If this happens open up your settings and change "F Stretch" to a value around 0.20**
 
 <br> 
 
