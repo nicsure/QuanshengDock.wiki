@@ -14,6 +14,10 @@ and _`suggest to subscribe there`_
 # Universal talk about
 [Tech Minds](https://www.youtube.com/watch?v=KbEFBB1haY4)
 
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5f949e28-c846-4e46-8daa-4cde338c3022" hspace="20" >](https://www.youtube.com/watch?v=vgVocQpSF7s)
+
 [Ham tech](https://www.youtube.com/watch?v=H3ERg-r9sSk)
+
+[Ham tech - All his video's about Dock](https://www.youtube.com/results?search_query=HamTechRadio+dock)
 
 # Next
