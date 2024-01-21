@@ -11,9 +11,9 @@ This is caused by [Radio control](https://github.com/nicsure/QuanshengDock/wiki/
 
 Solution is to STOP the communication
 
-   * Change Menu 60.`Remote` to OFF
+   * Change Menu 60.`Remote` to **OFF**
    * Now Chirp can be used.
-   * When ready, switch ON `remote` or Power-Off and -On (`Remote` is default ON after power-up)
+   * When ready, switch **ON** 60.`remote` or _**Power-Off** and -**On**_ (`Remote` is default ON after power-up)
 
 <br>
 
