@@ -30,12 +30,15 @@ Select Settings - Left below =>
 
 # PTT is default blocked
 
-First UNLOCK PTT
+First UNLOCK PTT by pressing TX
+
 <img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/69dccae3-98fb-4e38-a67a-4b42dac381ac" hspace="40" >
 
 Now when you press PTT, the radio will display **TX DISABLE** because _transmission is blocked on that frequency_.
 
 # And all the other functionality
+
+<br>
 
 # What's all included in the QS-Dock program
 
