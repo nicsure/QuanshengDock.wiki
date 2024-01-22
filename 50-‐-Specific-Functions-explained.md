@@ -1,5 +1,32 @@
 Separate section for specific functions
 
-# Channels editor
+# What's all included in the QS-Dock program
 
-# Next
+## Features
+- Enhanced preset/channel scanner.
+- Hardware level VFO (experimental)
+- Enhanced LCD display cloning. Font and color selection.
+- Channel Editor with ability to adjust multiple channels simultaneously.
+- RepeaterBook Integration.
+- Spectrum Analyzer with monitor mode.
+- Waterfall display.
+- Audio passthrough.
+
+## Recent Changes
+- XVFO CW Mode
+- CHIRP Fix
+- Preset selector wheel
+- Watch and Respond feature
+- Mutiple VFOs A, B, C and D added
+- Mouse wheel changes XVFO freq by set step when pointer is over jog wheel.
+- Individual digit adjustment with mouse wheel
+- XVFO Scanner facelift
+- XVFO preset scanner (very early design, functional but ugly. Just like me)
+- Fixed two erroneous DCS codes
+- Added Ultra Wide and Ultra Low bandwidth settings, not sure how useful they'll be though. (XVFO)
+- Fixed bug in channel editor preventing entry of negative offset frequency.
+- Auto Squelch (XVFO).
+- Channel import to XVFO Presets.
+- Mic Gain (XVFO).
+- RX CTCSS/DCS Implemented (XVFO).
+- XVFO TX implemented as well as other features.
