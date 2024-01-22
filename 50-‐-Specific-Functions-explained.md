@@ -1,5 +1,3 @@
-Separate section for specific functions
-
 # What's all included in the QS-Dock program
 
 ## Features
