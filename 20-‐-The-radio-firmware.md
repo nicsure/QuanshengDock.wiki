@@ -54,7 +54,6 @@ Flashing firmware is possible with a separate program, but can now be done much 
 * **Select** _the Com-port_ where the programming-interface is connected.
 
   <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5cb791cb-5967-4d8b-9fb4-59f6a0c0a53f">
-<br> 
 
 * Press **Connect** and the firmware programming starts (White LED starts flashing) and view the progress in the browser-screen
 * Just wait ... until
