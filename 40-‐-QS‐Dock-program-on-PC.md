@@ -59,6 +59,8 @@ Select Settings - Left below =>
 - Audio passthrough.
 
 ## Recent Changes
+- XVFO CW Mode
+- CHIRP Fix
 - Preset selector wheel
 - Watch and Respond feature
 - Mutiple VFOs A, B, C and D added
