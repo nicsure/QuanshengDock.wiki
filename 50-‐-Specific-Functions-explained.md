@@ -31,6 +31,6 @@ Separate section for specific functions
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features.
 
-The best thing you can do now is watch the latest video.
+The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
 All functions are explained and demonstrated.
 
