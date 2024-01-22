@@ -30,3 +30,7 @@ Separate section for specific functions
 - Mic Gain (XVFO).
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features.
+
+The best thing you can do now is watch the latest video.
+All functions are explained and demonstrated.
+
