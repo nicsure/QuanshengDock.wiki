@@ -60,5 +60,13 @@ Flashing firmware is possible with a separate program, but can now be done much 
 
   ![Flash 100](https://github.com/nicsure/QuanshengDock/assets/148579604/870a27b3-5485-45d6-ac48-81546d3ab07a)
 
-* When finished, disconnect the programming interface and enjoy a new release version ;-)
+* When finished, disconnect the programming interface 
+
+* Now you can continue with next chapters ..
+
+    * [30 ‐ Connection between radio and PC](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC)
+
+       and
+
+    * [40 ‐ QS‐Dock program on PC](https://github.com/nicsure/QuanshengDock/wiki/40-%E2%80%90-QS%E2%80%90Dock-program-on-PC)
 
