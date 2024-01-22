@@ -22,7 +22,7 @@
 <br>
 
 
-The purpose of this Wiki is an Online manual for the Quansheng-Dock project (_**QS-Dock**_)
+The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_**QS-Dock**_)
 
 This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
