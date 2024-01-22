@@ -1,11 +1,10 @@
-How2 and functionality of Dock will be explained here
+The radio firmware is based on EGZumer firmware with customized functions.
 
-**********************************
+The radio _continuously listens to commands_ via the programming cable and _responds and continuously transmits the status_ such as the screen information.
 
 You will need to program the radio with the accompanying firmware found [here ](https://github.com/nicsure/quansheng-dock-fw/releases)
 
-
-**********************************
+*******************************
 
 ## Make an eeprom-backup (once)
 
