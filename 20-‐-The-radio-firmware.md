@@ -42,18 +42,18 @@ Flashing firmware is possible with a separate program, but can now be done much 
 
 * Use this [section in de README.md "Modified firmware forked from"](https://github.com/nicsure/quansheng-dock-fw#modified-firmware-forked-from-httpsgithubcomegzumeruv-k5-firmware-custom) 
 
- * Press (there) the text 🗲FLASH WITH A BROWSER🗲 (Chromium based browsers only). Thanks go to egzumer for providing this tool.
+    * Press (there) the text 🗲FLASH WITH A BROWSER🗲 (Chromium based browsers only). Thanks go to egzumer for providing this tool.
 
-[<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9c75d1cb-4dec-4d4e-98a4-eb1968dfdc14" hspace="30" >](https://github.com/nicsure/quansheng-dock-fw#modified-firmware-forked-from-httpsgithubcomegzumeruv-k5-firmware-custom)
+[<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9c75d1cb-4dec-4d4e-98a4-eb1968dfdc14" hspace="60" >](https://github.com/nicsure/quansheng-dock-fw#modified-firmware-forked-from-httpsgithubcomegzumeruv-k5-firmware-custom)
 
-* Continue with
+   * Continue with
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8357e6eb-8ac9-4541-95af-fcb7eb18569e" hspace="30" >
 
-* Press **Flash firmware** and a screen pops-up.
-* **Select** _the Com-port_ where the programming-interface is connected.
+   * Press **Flash firmware** and a screen pops-up.
+   * **Select** _the Com-port_ where the programming-interface is connected.
 
-  <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5cb791cb-5967-4d8b-9fb4-59f6a0c0a53f">
+<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5cb791cb-5967-4d8b-9fb4-59f6a0c0a53f" hspace="30" >
 
 * Press **Connect** and the firmware programming starts (White LED starts flashing) and view the progress in the browser-screen
 * Just wait ... until
