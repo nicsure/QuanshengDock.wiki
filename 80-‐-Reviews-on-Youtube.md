@@ -1,8 +1,6 @@
 # First impression - Nicsure
 
-Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos)
-
-and _`suggest to subscribe there`_ 
+Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_ 
 
 [![Video-s dd 20-1-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/d547ade0-910b-4f04-8a07-00430865fe5f)](https://www.youtube.com/@nicsure/videos)
 
