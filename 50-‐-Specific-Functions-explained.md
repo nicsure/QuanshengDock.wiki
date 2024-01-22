@@ -31,6 +31,10 @@ Separate section for specific functions
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features.
 
+# Demo video's
+
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
 All functions are explained and demonstrated.
+
+[Here are all the video's](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
 
