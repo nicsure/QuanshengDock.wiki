@@ -4,7 +4,7 @@
 - Enhanced preset/channel scanner.
 - Hardware level VFO (experimental)
 - Enhanced LCD display cloning. Font and color selection.
-- Channel Editor with ability to adjust multiple channels simultaneously.
+- Channel Editor with ability to adjust multiple channels simultaneously. [See video](https://youtu.be/F-0XeIchMQg?t=65)
 - RepeaterBook Integration.
 - Spectrum Analyzer with monitor mode.
 - Waterfall display.
