@@ -1,4 +1,4 @@
-<img align="left" width="175" src="https://github.com/nicsure/QuanshengDock/assets/148579604/c1f5579e-75d4-4153-a9f0-7f030ee9485e">
+<img align="left" width="150" src="https://github.com/nicsure/QuanshengDock/assets/148579604/c1f5579e-75d4-4153-a9f0-7f030ee9485e">
 
 <br>
 
