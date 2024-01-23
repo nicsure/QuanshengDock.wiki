@@ -3,8 +3,6 @@ _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 
 # ToDo
 
-* Make Sticky in Issue: Read [Online Manual here in Wiki](https://github.com/nicsure/QuanshengDock/wiki)
-
 * Mention the [Wiki as Online manual](https://github.com/nicsure/QuanshengDock/wiki) in de README.md
 
 **************************************************
