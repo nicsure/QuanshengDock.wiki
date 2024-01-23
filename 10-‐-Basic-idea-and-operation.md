@@ -1,6 +1,8 @@
 The idea of QS-Dock is to transfer control from radio keys to the PC
 
-It is explained in the first official video [**Demonstration**](https://www.youtube.com/watch?v=UwTz5wricmY)
+It is explained in the first official video: [**Demonstration**](https://www.youtube.com/watch?v=UwTz5wricmY) 
+
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/f3756aa7-3979-4cc5-8da2-34593bc129da" hspace="40" >](https://www.youtube.com/watch?v=UwTz5wricmY)
 
 # PC program QS-Dock
 The PC runs a program with a **_graphical interface_** that is divided into various functions to operate the radio.
