@@ -6,7 +6,7 @@
 
 
 # Welcome to the QuanshengDock Wiki
-<img align="right" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/be76c6d7-30f2-4de0-b1f8-29b526da8222">
+<img align="right" width="175" src="https://github.com/nicsure/QuanshengDock/assets/148579604/be76c6d7-30f2-4de0-b1f8-29b526da8222">
 
 <br>
 
