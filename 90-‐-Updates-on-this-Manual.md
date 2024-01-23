@@ -1,3 +1,5 @@
+<img align="right" width="250" src="https://github.com/nicsure/QuanshengDock/assets/148579604/cec079de-2f2e-4753-8254-de84265ad5da">
+
 _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 
 # Improvement proposals
