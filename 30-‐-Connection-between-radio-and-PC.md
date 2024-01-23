@@ -50,6 +50,18 @@ Possibly add a resistor internally and possibly also a capacitor due to DC volta
 
 <img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="40" >
 
+###  Another idea:
+
+You can also use a second 2.5 mm Y-cable/Split cable to split the audio to the PC.
+
+* And then insert the resistor into the 2.5mm plug in the line to the PC.
+
+### Or buy this 3-way-splitter
+
+<img width="200" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a7fbdd52-70fa-4b98-b929-970b0268f274" hspace="40" >
+
+* And then insert the resistor into the 2.5mm plug in the line to the PC.
+
 ## Better HF shielding of Y-cable
 The 3.5 mm hads No Gound signal. So the 3.5 mm Y-cable is _RFI-sensitive to HF-interference._
 
