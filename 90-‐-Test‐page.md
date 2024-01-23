@@ -11,13 +11,8 @@ _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 
 * New text can be placed here below in draft as _proposal _and for _testing layout_
 
+Empty ...... that means I am DONE !
 
-
-# Text from README.md
-
-**Installation**
-: The app is essentially portable and can be placed anywhere. If installing from the release build, just unzip it to a location of your choice and run the "QuanshengDock.exe" inside the folder.
-You will also need to program the radio with the accompanying firmware found here : https://github.com/nicsure/quansheng-dock-fw
-
+![KLaar](https://github.com/nicsure/QuanshengDock/assets/148579604/d69742a8-c4df-4902-8062-5191a1cb3dea)
 
 
