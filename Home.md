@@ -10,8 +10,6 @@
 
 <br>
 
-<br>
-
 **The wiki is continuously updated as the project continues to develop.** 
 
 _Feel free to read along_
