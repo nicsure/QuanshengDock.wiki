@@ -1,6 +1,6 @@
 _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 
-# 
+# Improvement proposals
 
 If you have an idea, [create an Issue with label [Documentation]](https://github.com/nicsure/QuanshengDock/issues)
 
