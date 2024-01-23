@@ -21,6 +21,8 @@ The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_
 
 On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
+If you have an _idea or improvement-proposal_ . . [here are instructions](https://github.com/nicsure/QuanshengDock/wiki/90-%E2%80%90-Updates-on-this-Manual#improvement-proposals)
+
 This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
 ***
