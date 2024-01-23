@@ -2,9 +2,6 @@
 
 <br>
 
-<br>
-
-
 # Welcome to the QuanshengDock Wiki
 <img align="right" width="150" src="https://github.com/nicsure/QuanshengDock/assets/148579604/be76c6d7-30f2-4de0-b1f8-29b526da8222">
 
