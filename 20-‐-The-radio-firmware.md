@@ -28,7 +28,8 @@ Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneO
 
 ## Installation Video
 First watch this video ( _until timestamp 3:45_ )
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1a53db13-c824-4540-80e6-0c7bee1efa6c" hspace="40" >](https://www.youtube.com/watch?v=hpqNe5n4Kmo)
+
+[<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1a53db13-c824-4540-80e6-0c7bee1efa6c" hspace="40" >](https://www.youtube.com/watch?v=hpqNe5n4Kmo)
 
 ## Flash the latest firmware release
 
