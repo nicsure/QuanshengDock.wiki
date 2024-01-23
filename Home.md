@@ -19,11 +19,11 @@ _Feel free to read along_
 
 The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_**QS-Dock**_)
 
+On the right you will see a _table of contents_ with a logical structure and the sub-chapters
+
 This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
-
 ***
-
 
 # First impression... 
 
