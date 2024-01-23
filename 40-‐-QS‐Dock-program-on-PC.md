@@ -6,6 +6,11 @@ A [WFP Windows app](https://en.wikipedia.org/wiki/Windows_Presentation_Foundatio
 
 It requires .NET als a "driver" to make this nice graphical interface on the PC.
 
+## Installation Video
+First watch this video ( _set from timestamp 3:45_ )
+
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1a53db13-c824-4540-80e6-0c7bee1efa6c" hspace="40" >](https://youtu.be/hpqNe5n4Kmo?t=226)
+
 # Install
 
 **Download**
