@@ -19,7 +19,7 @@
 - Mouse wheel changes XVFO freq by set step when pointer is over jog wheel.
 - Individual digit adjustment with mouse wheel
 - XVFO Scanner facelift
-- XVFO preset scanner (very early design, functional but ugly. Just like me)
+- XVFO preset scanner (very early design, functional but ugly. Just like me). [See video](https://www.youtube.com/watch?v=yiDKJ1loVbg)
 - Fixed two erroneous DCS codes
 - Added Ultra Wide and Ultra Low bandwidth settings, not sure how useful they'll be though. (XVFO)
 - Fixed bug in channel editor preventing entry of negative offset frequency.
