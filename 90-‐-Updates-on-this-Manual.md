@@ -15,6 +15,8 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 * Mention the [Wiki as Online manual](https://github.com/nicsure/QuanshengDock/wiki) in de README.md
 
+<br>
+
 **************************************************
 
 * New text can be placed here below in draft as _proposal _and for _testing layout_
