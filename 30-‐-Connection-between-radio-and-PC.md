@@ -51,7 +51,7 @@ Possibly add a resistor internally and possibly also a capacitor due to DC volta
 <img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="40" >
 
 ## Better HF shielding of Y-cable
-The 3.5 mm hads No Gound signal. So the 3.4mm Y-cable is sensitive to HF-interference.
+The 3.5 mm hads No Gound signal. So the 3.5 mm Y-cable is _RFI-sensitive to HF-interference._
 
 ## AIOC cable
 Provides the combined function of **_programming cable_** and _**sound card**_ in one
