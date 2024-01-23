@@ -1,16 +1,20 @@
-<img align="left" width="250" src="https://github.com/nicsure/QuanshengDock/assets/148579604/c1f5579e-75d4-4153-a9f0-7f030ee9485e">
+<img align="left" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/c1f5579e-75d4-4153-a9f0-7f030ee9485e">
 
 <br>
 
 <br>
 
-<br>
 
 # Welcome to the QuanshengDock Wiki
+<img align="right" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/be76c6d7-30f2-4de0-b1f8-29b526da8222">
 
 <br>
 
-**WIKI is under construction.** _Feel free to read along_
+<br>
+
+**The wiki is continuously updated as the project continues to develop.** 
+
+_Feel free to read along_
 
 <br>
 
@@ -27,7 +31,8 @@ The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_
 This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
 
-****************************************
+***
+
 
 # First impression... 
 
