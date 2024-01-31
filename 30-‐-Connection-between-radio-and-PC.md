@@ -79,6 +79,11 @@ See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock
 ## Bluetooth
 First experiments ....
 
+## Digirig
+.... see [Issue #5](https://github.com/nicsure/QuanshengDock/issues/5)
+
+_reference:_ Use [Digirig](https://digirig.net/) for [Computer Aided Transciever (CAT)](https://en.wikipedia.org/wiki/Computer_Aided_Transceiver)
+
 ## ...
 
 # Schematic drawing
