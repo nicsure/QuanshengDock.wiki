@@ -8,6 +8,20 @@
 
 <br>
 
+# New version QS-dock; Start with default settings = clear the old configuration.
+Although I try to minimize config conflicts between versions, it is possible that a configuration setting from an older version causes problems with a newer version. This can cause any number of random issues that it's IMPOSSIBLE to replicate or narrow down.
+
+Please, before reporting issues or bugs, run the Dock from a clean state. To do this, make sure the Dock is NOT running, go to your windows user Documents folder, in there you will see a folder called "QuanshengDock", this folder contains all your saved settings, presets etc... Either rename this folder or delete it. Then start the Dock again, you will probably have to set the serial port up again.
+
+Also make sure to quote the version you are running. If you are running an older version than the latest release, then update as the issue may have been addressed.
+
+Now see if the same problem exists as before. Only then should you report it.
+Bug reports should ALWAYS be reported from this clean state, including the steps required to replicate the issue FROM THE CLEAN STATE.
+
+A future release will have a "Return to factory defaults" option in the settings for this purpose.
+
+<br>
+
 # HUGE text on the LCD screen in QS-Dock
 If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. **If this happens open up your settings and change "F Stretch" to a value around 0.20**
 
@@ -47,6 +61,8 @@ Solution is to STOP the communication
 An other suggestion is this converter cable
 
 <img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87" hspace="40" >
+
+<br>
 
 # Where is the channel-editor in XVFO ?
 It imports from the channel editor on the main interface.
