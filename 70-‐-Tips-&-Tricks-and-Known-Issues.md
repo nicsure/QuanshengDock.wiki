@@ -8,7 +8,7 @@
 
 <br>
 
-# New version QS-dock; Start with default settings = clear the old configuration.
+# New version QS-dock: Start with default settings = clear the old configuration.
 Although I try to minimize config conflicts between versions, it is possible that a configuration setting from an older version causes problems with a newer version. This can cause any number of random issues that it's IMPOSSIBLE to replicate or narrow down.
 
 Please, before reporting issues or bugs, run the Dock from a clean state. To do this, make sure the Dock is NOT running, go to your windows user Documents folder, in there you will see a folder called "QuanshengDock", this folder contains all your saved settings, presets etc... Either rename this folder or delete it. Then start the Dock again, you will probably have to set the serial port up again.
