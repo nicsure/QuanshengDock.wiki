@@ -48,4 +48,12 @@ An other suggestion is this converter cable
 
 <img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87" hspace="40" >
 
+# Where is the channel-editor in XVFO ?
+It imports from the channel editor on the main interface.
+
+* Use the channel editor as normal to read the radio or load from a saved channel file.
+Then go to the XVFO and select `All` to pull all your channels from the Channel Editor into the XVFO
+
+* `Update` is used to compare the channels in the XVFO against the ones in the Channel Editor and apply any differences.
+
 
