@@ -21,10 +21,10 @@ First watch this video ( _set from timestamp 3:45_ )
 : The app is essentially portable and can be placed anywhere. If installing from the release build, just unzip it to a location of your choice and run the `QuanshengDock.exe` inside the folder.
 
 > [!NOTE] 
-> - If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. **If this happens open up your settings and change "F Stretch" to a value around 0.20**
->- You also need [.NET 6 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.418-windows-x64-installer). It will be installed on initial use
 > - Your virusscanner might detect the `QuanshengDock.dll` as suspicious and quarantine this file.
-Then you must _correct this manually_
+Then you must _correct this manually_ in the management screen of your virus scanner
+>- QuanshengDock needs [.NET 6 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.418-windows-x64-installer). It will be installed on initial use
+> - If upgrading from a version before 0.27.3q the new version will likely have HUGE text on the LCD screen. This is because I had to change the way the "F Stretch" feature worked. **If this happens open up your settings and change "F Stretch" to a value around 0.20**
 
 # Initial screen
 <img width="500" src="https://github.com/nicsure/QuanshengDock/assets/148579604/06d44418-74f1-4da7-ac8d-e0f31f8b09d4" hspace="40" >
