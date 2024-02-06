@@ -74,13 +74,16 @@ In Settings the soundcard can be activated and heard via Enabled Passthrough
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
 
-### How2 configure the AOIC optimal in windows
-In this video the optimal configuratin is explained
+### Solder and Flash the AIOC
 
-[![AIOC configuration](https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec)](https://www.youtube.com/watch?v=IrnzWVdOlu8)
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="40" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
 
-### demo
+### How2 configure Windows optimal
+* In this video the optimal configuration is explained
 
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="40" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
+
+### Demo's
 See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
 ## Bluetooth
