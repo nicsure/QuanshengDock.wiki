@@ -47,7 +47,7 @@ More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIO
 
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
-<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
 
 ### Solder and Flash the AIOC
 
