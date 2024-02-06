@@ -73,7 +73,7 @@ Possibly add a resistor internally and possibly also a capacitor due to DC volta
 
 <img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="40" >
 
-###  Another idea:
+###  Another idea
 
 You can also use a second 2.5 mm Y-cable/Split cable to split the audio to the PC.
 
