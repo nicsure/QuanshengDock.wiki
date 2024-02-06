@@ -10,6 +10,8 @@ In parallel, the Microphone and Speaker are connected to the PC (as Line-In and 
 # Hardware Requirements
 The app will work with just the programming cable but you won't be able to hear the radio's audio as the programming cable cuts out the main speaker. You also won't be able to properly transmit as it cuts out the radio's microphone too. So to transmit voice you'll need an external microphone also.
 
+## Initial idea: interface using Y-cables
+
 In order to hear the audio you'll need to make a simple wiring harness. I made mine from 2.5mm/3.5mm stereo Y cable adapters, a 47k resistor and a 3.5mm stereo patch cable.
 - Cut one of the tails of the 2.5mm adapter in half and isolate the inner conductors on both sides, there will be three, An outer shield which is ground, and two wires, one of which carries the audio and the other carries the serial TX.
 - Determine which of these is the audio. It is the wire connecting to the tip (end) of the 2.5mm jack plug, you can use a multi-meter in continuity mode to do this.
@@ -26,8 +28,7 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
-
-# Hardware Configuration
+### Hardware Configuration
 As previously mentioned you can just use a programming cable alone without any audio, but if you're using the wiring harness
 - plug the programming cable's 3.5mm jack into either of the 3.5mm Y cable's tails.
 - The programming cable's 2.5mm jack should be plugged into the **UNMODIFIED** tail of the 2.5mm Y adapter.
@@ -37,6 +38,28 @@ As previously mentioned you can just use a programming cable alone without any a
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
 
 <img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c" hspace="40" >
+
+## AIOC cable
+Provides the combined function of **_programming cable_** and _**sound card**_ in one
+
+More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIOC)
+
+In Settings the soundcard can be activated and heard via Enabled Passthrough
+
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
+
+### Solder and Flash the AIOC
+
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="40" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
+
+### How2 configure Windows optimal
+* In this video the optimal configuration is explained
+
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="40" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
+
+### Demo's
+* See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
+
 
 # Options for connectivity that are being investigated
 
@@ -64,27 +87,6 @@ You can also use a second 2.5 mm Y-cable/Split cable to split the audio to the P
 
 ## Better HF shielding of Y-cable
 The 3.5 mm hads No Gound signal. So the 3.5 mm Y-cable is _RFI-sensitive to HF-interference._
-
-## AIOC cable
-Provides the combined function of **_programming cable_** and _**sound card**_ in one
-
-More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIOC)
-
-In Settings the soundcard can be activated and heard via Enabled Passthrough
-
-<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
-
-### Solder and Flash the AIOC
-
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="40" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
-
-### How2 configure Windows optimal
-* In this video the optimal configuration is explained
-
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="40" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
-
-### Demo's
-See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
 ## Bluetooth
 First experiments ....
