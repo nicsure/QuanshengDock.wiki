@@ -25,7 +25,7 @@ If you have an _idea or improvement-proposal_ . . [here are instructions](https:
 
 This _manual_ is located at [https://github.com/nicsure/QuanshengDock/wiki](https://github.com/nicsure/QuanshengDock/wiki)
 
-## Support this project
+# Support this project
 > [!TIP]
 > Read here [how to support this project](https://github.com/nicsure/QuanshengDock#support)
 
