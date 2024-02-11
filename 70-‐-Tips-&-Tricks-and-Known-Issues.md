@@ -27,6 +27,13 @@ If upgrading from a version before 0.27.3q the new version will likely have HUGE
 
 <br> 
 
+# For TX use SPACE-bar on your keyboard as PTT 
+It's impossible for (external) PTT to work with the XVFO, the reason is because the physical PTT switch cuts off the serial RX data and that is required for the XVFO to function. 
+The only way to transmit in XVFO is with the PTT button on-screen or with space-bar. 
+Basically, software PTT only. That's just a physical limitation of the radio itself.
+
+<br> 
+
 # Chirp does not work
 
 This is caused by [Radio control](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC#radio-control) communication between radio and PC via the programming interface.
