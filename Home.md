@@ -36,7 +36,7 @@ Suggest to [watch this video first](https://www.youtube.com/watch?v=UwTz5wricmY)
 
 and for all actual info see all the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_
 
-[![Nics videos dd 06-02-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/661c0d5c-4f9b-4183-941d-c9cba16cfa4e)](https://www.youtube.com/@nicsure/videos)
+[![NIC- 12-02-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/16363a4b-90a7-468d-b4ea-eebbeaa2a2a6)](https://www.youtube.com/@nicsure/videos)
 
 # Translations
 
