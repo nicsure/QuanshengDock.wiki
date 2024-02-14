@@ -29,6 +29,21 @@
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features. [See video](https://www.youtube.com/watch?v=yiDKJ1loVbg)
 
+# Specific Functions
+
+## RANGE memory channel
+XVFO channels can now define _**a range of frequencies**_ for the scanner. To do this:
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/84d127a7-d82d-4ab2-aa53-011b3c624f6a)" hspace="30" >
+
+* Create a channel with a split frequency, the RX frequency is the start of the range, the TX frequency is the end
+* It will scan through the range in steps defined by whatever the step is set to.
+* When saving the channel save it with a name that starts with `RANGE` (must be upper case)
+
+## AGC of RF-gain
+* AGC is the normal mode , `RF Gain` overrides it
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d59bc32a-44a4-4359-9013-4c81abde40ba)" hspace="30" >
+
 # Demo video's
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
