@@ -28,6 +28,10 @@ The original USB-to-radio cable is missing the audio line.
 ## 4-pin (almost) AIOC
 If the PC has an 4 pin connector ....than it is (almost) an AIOC.
 
+This cable works pretty well with **js8call** with voice cat control
+* Cat is going via USB
+* Voice via jack
+
 _Waiting for some more info from Karol_
 
 # ToDo
