@@ -66,9 +66,12 @@ Credit to @Karol 👍
 The original USB-to-radio cable is missing the audio line.
 * So replace it with a 2.5 mm cable and a 3.5 mm cable to the USB-program-interface
 * Internally connect the audio to an extra 3.5 mm cable to line in of your PC.
-* Do not forget to add the 47 KOhm resitor and I also advise an 47uF elco.
+* Do not forget to add the 47 KOhm resistor and I also advise an 47uF elco.
 
 <img width="400" alt="Just for scanning Interface" src="https://github.com/nicsure/QuanshengDock/assets/148579604/b51a5b11-efbf-4477-b78b-b10b968005bf" hspace="40" >
+
+## 4-pin (almost) AIOC
+If the PC has an 4 pin connector ....than it is (almost) an AIOC.
 
 ### Demo's
 * See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
