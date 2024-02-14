@@ -1,4 +1,4 @@
-# Direwolf
+# Dire Wolf
 
 ## Dire Wolf is a modern software replacement for the old 1980's style TNC built with special hardware.
 
