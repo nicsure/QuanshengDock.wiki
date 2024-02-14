@@ -56,13 +56,6 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 * When the RF Gain button is lit, the AGC is disabled and the specific gain represented by the position of the slider is applied
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d59bc32a-44a4-4359-9013-4c81abde40ba)" hspace="30" >
 
-# Direwolf configuration 
-
-* See this video 
-
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6a494d56-9d3e-406b-b0e6-b240a32916e5" hspace="40" >](https://www.youtube.com/watch?v=tNXIOwoKMxg)
-
-
 # Demo video's
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
