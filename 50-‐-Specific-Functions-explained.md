@@ -11,6 +11,7 @@
 - Audio passthrough.
 
 ## Recent Changes
+- Messenger
 - XVFO CW Mode
 - CHIRP Fix
 - Preset selector wheel
