@@ -46,6 +46,7 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 * Define the memory channels per band, with "RANGE" at beginning of channelname.
 * Add those memory channels to an XVFO setting. This example `ALL RANGE(s)`
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8ca1b6b6-fda9-4469-b263-8e28e05228c3)" hspace="30" >
+
 * Start `scan` in and enjoy ;-)
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5fbb769c-ac9f-4fe8-a539-3e703850d4c9)" hspace="30" >
 
