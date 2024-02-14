@@ -58,6 +58,9 @@ In Settings the soundcard can be activated and heard via Enabled Passthrough
 
 [<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="40" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
 
+### Demo AIOC
+* See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
+
 ## Just for scanning interface
 
 If you use QD just for scanning, you can make a **_very simple interface_** without a microphone connector.
@@ -72,10 +75,6 @@ The original USB-to-radio cable is missing the audio line.
 
 ## 4-pin (almost) AIOC
 If the PC has an 4 pin connector ....than it is (almost) an AIOC.
-
-### Demo's
-* See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
-
 
 # Options for connectivity that are being investigated
 
