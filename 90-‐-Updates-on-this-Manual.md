@@ -28,6 +28,8 @@ The original USB-to-radio cable is missing the audio line.
 ## 4-pin (almost) AIOC
 If the PC has an 4 pin connector ....than it is (almost) an AIOC.
 
+_Waiting for some more info from Karol_
+
 # ToDo
 
 * Mention the [Wiki as Online manual](https://github.com/nicsure/QuanshengDock/wiki) in de README.md
