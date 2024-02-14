@@ -40,7 +40,7 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 * It will scan through the range in steps defined by whatever the step is set to.
 * When saving the channel save it with a name that starts with `RANGE` (must be upper case)
 
-## AGC of RF-gain
+## AGC or RF-gain adjustable
 * AGC is the normal mode , `RF Gain` overrides it
 * When the RF Gain button is lit, the AGC is disabled and the specific gain represented by the position of the slider is applied
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d59bc32a-44a4-4359-9013-4c81abde40ba)" hspace="30" >
