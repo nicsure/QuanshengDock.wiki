@@ -56,6 +56,9 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 * When the RF Gain button is lit, the AGC is disabled and the specific gain represented by the position of the slider is applied
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d59bc32a-44a4-4359-9013-4c81abde40ba)" hspace="30" >
 
+## DTMG decoding
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2631ac5b-69c2-4f44-b1e3-c7222a6100b5)" hspace="30" >
+
 # Demo video's
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
