@@ -2,6 +2,8 @@
 
 ## Dire Wolf is a modern software replacement for the old 1980's style TNC built with special hardware.
 
+The name is the abbreviation of **D**ecoded **I**nformation from **R**adio **E**missions for **W**indows **O**r **L**inux **F**ans
+
 Without any additional software, it can perform as:
 
 * APRS GPS Tracker
