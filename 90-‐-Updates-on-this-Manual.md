@@ -25,7 +25,7 @@ The original USB-to-radio cable is missing the audio line.
 
 <img width="500" alt="Just for scanning Interface" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a082089b-e47a-4d46-900e-b644bb54e24a" hspace="20" >
 
-<img width="250" alt="Just for scanning Interface" src="https://github.com/nicsure/QuanshengDock/assets/148579604/b51a5b11-efbf-4477-b78b-b10b968005bf" hspace="40" >
+<img width="250" alt="Just for scanning Interface" src="https://github.com/nicsure/QuanshengDock/assets/148579604/38fea2b0-829b-4865-b46e-75b5803a9055" hspace="40" >
 
 ## 4-pin (almost) AIOC
 If the PC has an 4 pin connector ....than it is (almost) an AIOC.
