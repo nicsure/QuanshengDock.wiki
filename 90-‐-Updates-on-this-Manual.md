@@ -15,7 +15,7 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 ## Just for scanning interface
 
-If you use QD just for scanning, you can make a **_very simple interface_** without a microphone connector.
+If you use QD just for scanning, you can make a **_very simple interface_** without a _microphone_ connector.
 Credit to @Karol 👍 
 
 The original USB-to-radio cable is missing the audio line.
