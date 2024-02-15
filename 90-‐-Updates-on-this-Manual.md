@@ -36,7 +36,7 @@ This cable works pretty well with **js8call** with voice cat control
 
 # ToDo
 
-* Mention the [Wiki as Online manual](https://github.com/nicsure/QuanshengDock/wiki) in de README.md
+* 
 
 <br>
 
