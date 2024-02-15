@@ -30,6 +30,12 @@
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features. [See video](https://www.youtube.com/watch?v=yiDKJ1loVbg)
 
+# Multiple Radios on the same PC
+* Supply config file name in command line to allow multi instance (control more than 1 radio)
+* See the video
+
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3206761c-9d51-418f-b7e8-2527c63dd574" hspace="40" >](https://www.youtube.com/watch?v=c0sFIm8gHmw)
+
 # XVFO functions
 
 ## RANGE memory channel
