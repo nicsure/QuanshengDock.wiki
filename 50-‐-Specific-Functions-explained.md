@@ -30,7 +30,7 @@
 - RX CTCSS/DCS Implemented (XVFO).
 - XVFO TX implemented as well as other features. [See video](https://www.youtube.com/watch?v=yiDKJ1loVbg)
 
-# Specific Functions
+# XVFO functions
 
 ## RANGE memory channel
 XVFO channels can now define _**a range of frequencies**_ for the scanner. To do this:
