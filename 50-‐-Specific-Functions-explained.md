@@ -61,8 +61,8 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2631ac5b-69c2-4f44-b1e3-c7222a6100b5)" hspace="30" >
 
 ##  Keyboard keys assignment
-`Space` is assigned to PTT (and will stop scanning)
-`Esc` stops scanning
+- `Space` is assigned to PTT (and will stop scanning)
+- `Esc` stops scanning
 
 # Demo video's
 
