@@ -22,7 +22,7 @@ Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nics
 Of course here 
 * **Online manual in Github** https://github.com/nicsure/QuanshengDock/wiki
 * But also
-   * **Youtube** https://www.youtube.com/@nicsure/videos
-   * **Telegram**-group https://t.me/quansheng_firmware/5772
+   * **Youtube**  https://www.youtube.com/@nicsure/videos
+   * **Telegram** https://t.me/quansheng_firmware/5772
    * **Facebook** www.facebook.com/groups/289656334131909
 
