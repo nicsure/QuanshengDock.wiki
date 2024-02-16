@@ -44,6 +44,7 @@ As previously mentioned you can just use a programming cable alone without any a
 Provides the combined function of **_programming cable_** and _**sound card**_ in one
 
 <img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1f202917-8501-4fbc-b39f-38474ac05877" hspace="30" >
+<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/085fa57d-5fe7-4af2-b3df-39c5ac131439" hspace="30" >
 
 More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIOC)
 
