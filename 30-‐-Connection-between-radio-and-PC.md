@@ -54,7 +54,7 @@ As previously mentioned you can just use a programming cable alone without any a
 
 ### Settings for QD
 
-The soundcard can be activated and heard via Enabled Passthrough
+* The soundcard can be activated and heard via Enabled Passthrough
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="30" >
 
