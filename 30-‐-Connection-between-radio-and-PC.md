@@ -65,9 +65,9 @@ The soundcard can be activated and heard via Enabled Passthrough
 ### Demo AIOC
 * See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
 
-# Options for connectivity that are being investigated
-
 <br>
+
+# Options for connectivity that are being investigated
 
 ## Alternative wiring of Hardware Configuration
 
