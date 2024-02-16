@@ -43,17 +43,19 @@ As previously mentioned you can just use a programming cable alone without any a
 
 Provides the combined function of **_programming cable_** and _**sound card**_ in one
 
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1f202917-8501-4fbc-b39f-38474ac05877" hspace="30" >]
+<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1f202917-8501-4fbc-b39f-38474ac05877" hspace="30" >
 
 More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIOC)
-
-In Settings the soundcard can be activated and heard via Enabled Passthrough
-
-<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="30" >
 
 ### Solder and Flash the AIOC
 
 [<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="30" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
+
+### Settings for QD
+
+The soundcard can be activated and heard via Enabled Passthrough
+
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="30" >
 
 ### How2 configure Windows optimal
 * In this video the optimal configuration is explained
