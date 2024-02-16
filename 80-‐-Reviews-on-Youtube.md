@@ -26,7 +26,7 @@ Of course here on Github
 
 * But also
    * **Youtube** https://www.youtube.com/@nicsure/videos
-   * **Discord** see invite on Youtube `Join the Discord`
+   * **Discord** use this invite [`Join the Discord`](https://discord.gg/qkNjs4wFAA)
    * **Telegram** https://t.me/quansheng_firmware/5772
    * **Facebook** www.facebook.com/groups/289656334131909
 
