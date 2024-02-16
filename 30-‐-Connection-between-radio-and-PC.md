@@ -98,7 +98,7 @@ _reference:_ Use [Digirig](https://digirig.net/) for [Computer Aided Transciever
 
 ## PCB with connectors
 
-This nice board combines all the wiring. _Credits to Paul Bartlett_
+This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 
 <img width="400" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/bb702554-e94e-423d-b0a0-80ce766f5fd7" hspace="40" >
 
