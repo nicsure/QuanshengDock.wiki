@@ -19,10 +19,14 @@ Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nics
 * [Ham tech - All his video's about Dock](https://www.youtube.com/results?search_query=HamTechRadio+dock)
 
 # Follow the project on the Internet
-Of course here 
-* **Online manual in Github** https://github.com/nicsure/QuanshengDock/wiki
+Of course here on Github
+* **Online manual** https://github.com/nicsure/QuanshengDock/wiki
+* **Latest release** https://github.com/nicsure/QuanshengDock/releases
+<br>
+
 * But also
-   * **Youtube**  https://www.youtube.com/@nicsure/videos
+   * **Youtube** https://www.youtube.com/@nicsure/videos
+   * **Discord** See invite on Youtube `Join the Discord`
    * **Telegram** https://t.me/quansheng_firmware/5772
    * **Facebook** www.facebook.com/groups/289656334131909
 
