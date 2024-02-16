@@ -92,9 +92,6 @@ You can also use a second 2.5 mm Y-cable/Split cable to split the audio to the P
 ## Better HF shielding of Y-cable
 The 3.5 mm hads No Gound signal. So the 3.5 mm Y-cable is _RFI-sensitive to HF-interference._
 
-## Bluetooth
-First experiments ....
-
 ## Digirig
 .... see [Issue #5](https://github.com/nicsure/QuanshengDock/issues/5)
 
@@ -110,6 +107,9 @@ This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 * Top Right; _**audio to the PC**_
 * Left bottum (2x); the _**Programming cable**_
 * Right bottum (2x); the _**External Microphone**_
+
+## Bluetooth
+First experiments ....
 
 ## ... next ... ?
 
