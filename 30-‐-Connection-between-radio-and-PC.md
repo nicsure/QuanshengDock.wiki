@@ -96,6 +96,18 @@ First experiments ....
 
 _reference:_ Use [Digirig](https://digirig.net/) for [Computer Aided Transciever (CAT)](https://en.wikipedia.org/wiki/Computer_Aided_Transceiver)
 
+## PCB with connectors
+
+This nice board combines all the wiring. _Credits to Paul Bartlett_
+
+<img width="400" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/bb702554-e94e-423d-b0a0-80ce766f5fd7" hspace="40" >
+
+* Top-left; the _**Programming cable**_
+* 2x top Right; 2.5 mm and 3.5 mm _**cables to the radio**_
+* Left bottum; _**the External Microphone**_
+* Right bottum; _**audio to the PC**_
+
+
 ## ...
 
 # Schematic drawing
