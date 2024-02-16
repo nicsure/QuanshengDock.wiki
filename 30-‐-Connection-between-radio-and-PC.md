@@ -100,13 +100,12 @@ _reference:_ Use [Digirig](https://digirig.net/) for [Computer Aided Transciever
 
 This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 
-<img width="400" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/bb702554-e94e-423d-b0a0-80ce766f5fd7" hspace="40" >
+<img width="400" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3609bd41-058d-407d-bf70-b81ca2da4d79" hspace="40" >
 
-* Top-left; the _**Programming cable**_
-* 2x top Right; 2.5 mm and 3.5 mm _**cables to the radio**_
-* Left bottum; _**the External Microphone**_
-* Right bottum; _**audio to the PC**_
-
+* Top-left (2x); 2.5 mm and 3.5 mm _**cables to the radio**_
+* Top Right; _**audio to the PC**_
+* Left bottum (2x); the _**Programming cable**_
+* Right bottum (2x); _**the External Microphone**_
 
 ## ... next ... ?
 
