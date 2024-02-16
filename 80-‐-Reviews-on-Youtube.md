@@ -28,7 +28,4 @@ Of course here on Github
    * **Youtube** https://www.youtube.com/@nicsure/videos
    * **Discord** use this invite [`Join the Discord`](https://discord.gg/qkNjs4wFAA)
    * **Telegram** https://t.me/quansheng_firmware/5772
-   * **Facebook** www.facebook.com/groups/289656334131909
-* or
    * **Facebook** https://m.facebook.com/groups/289656334131909/
-   * **Facebook** https://facebook.com/groups/289656334131909/
