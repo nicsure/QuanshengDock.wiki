@@ -67,6 +67,8 @@ The soundcard can be activated and heard via Enabled Passthrough
 
 # Options for connectivity that are being investigated
 
+<br>
+
 ## Alternative wiring of Hardware Configuration
 
 The microphone has an earplug at the bottom.
