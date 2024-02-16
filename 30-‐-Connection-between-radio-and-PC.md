@@ -56,7 +56,7 @@ In Settings the soundcard can be activated and heard via Enabled Passthrough
 ### How2 configure Windows optimal
 * In this video the optimal configuration is explained
 
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="40" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/96d40987-e892-4b5f-af97-72a05612ecec" hspace="30" >](https://www.youtube.com/watch?v=IrnzWVdOlu8)
 
 ### Demo AIOC
 * See here [aioc-works-fine-with-qs-dock](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube#aioc-works-fine-with-qs-dock)
