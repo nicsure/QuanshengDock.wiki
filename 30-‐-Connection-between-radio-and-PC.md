@@ -105,7 +105,7 @@ This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 * Top-left (2x); 2.5 mm and 3.5 mm _**cables to the radio**_
 * Top Right; _**audio to the PC**_
 * Left bottum (2x); the _**Programming cable**_
-* Right bottum (2x); _**the External Microphone**_
+* Right bottum (2x); the _**External Microphone**_
 
 ## ... next ... ?
 
