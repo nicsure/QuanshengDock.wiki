@@ -22,9 +22,9 @@ In order to hear the audio you'll need to make a simple wiring harness. I made m
 - Connect both sides of the tail grounds (outer shield) back together and connect those to the patch cable's outer shield.
 - Connect the tail's TX data lines back together.
 
-<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d" hspace="40" >
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/264fa656-c187-4596-b686-d964306d619d" hspace="30" >
 
-<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75" hspace="40" >
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d5286db1-e7da-4910-958e-cd3e83cfed75" hspace="30" >
 
 You may be wondering why you can't just use an external speaker, the reason is because the audio needs to be converted to high-impedance to prevent the audio bleeding over the serial data. If you just connect a low impedance speaker (like in a speaker microphone) and the programming cable using the Y adapters, when there's any audio from the radio, the serial line gets flooded with garbage data.
 
@@ -37,7 +37,7 @@ As previously mentioned you can just use a programming cable alone without any a
 - Plug both Y adapter's jacks into the radio.
 - Connect the 3.5mm patch lead to your PC's line input or you may use any device that can accept audio line input.
 
-<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c" hspace="40" >
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3213a529-0f9f-4ca1-8d11-bbfe4e2e1b0c" hspace="30" >
 
 ## Integrated solution with AIOC
 
@@ -47,11 +47,11 @@ More detail info on [https://github.com/skuep/AIOC](https://github.com/skuep/AIO
 
 In Settings the soundcard can be activated and heard via Enabled Passthrough
 
-<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="40" >
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c3ed1af-d670-42c8-8060-1407bdee8d02" hspace="30" >
 
 ### Solder and Flash the AIOC
 
-[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="40" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
+[<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dcdbaee5-5ff3-4146-98ae-f8c6ba337013" hspace="30" >](https://www.youtube.com/playlist?list=PL68-sSojEohPYc4szYuVAu885jg2jpMtT)
 
 ### How2 configure Windows optimal
 * In this video the optimal configuration is explained
@@ -71,7 +71,7 @@ The radio audio also comes from there. You do have 2 cables to your microphone, 
 
 Possibly add a resistor internally and possibly also a capacitor due to DC voltage from the UVK5(8) on the audio-signal
 
-<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="40" >
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/da533a4c-dd1e-456e-8317-3a20a3609b40" hspace="30" >
 
 ###  Another idea
 
@@ -81,7 +81,7 @@ You can also use a second 2.5 mm Y-cable/Split cable to split the audio to the P
 
 ### Or buy this 3-way-splitter
 
-<img width="200" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a7fbdd52-70fa-4b98-b929-970b0268f274" hspace="40" >
+<img width="200" alt="3-way-splitter" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a7fbdd52-70fa-4b98-b929-970b0268f274" hspace="30" >
 
 * And then insert the resistor into the 2.5mm plug in the line to the PC.
 
