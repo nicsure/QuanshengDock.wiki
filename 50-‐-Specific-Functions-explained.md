@@ -83,7 +83,8 @@ But have a LOOK at THIS .... it all works
 
 ##  Keyboard key-assignment
 - `A B C D` select distinct VFO: A, B, C or D. 
-- `PgUp` and `PgDown` selecting/change presets/channels, like the lower rotary encoder 
+- `Tab` swap between the VFO's. Or use `VFO` on the screen
+- `PgUp` and `PgDown` selecting/change presets/channels. Or use `lower rotary encoder` on the screen 
 - `Arrow` change VFO frequency
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
      * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan.
