@@ -57,6 +57,12 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 * Start `Scan` in and enjoy ;-)
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5fbb769c-ac9f-4fe8-a539-3e703850d4c9)" hspace="30" >
 
+### Better bar-graph plotting for scan RANGEs.
+_and also:_ **Monitor message in scan window now displays the actual frequency being monitored in a RANGE.**
+
+That looks like this 
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a0ea0692-e4e3-4d19-b9c0-3b898abbb130)" hspace="30" >
 
 ## AGC or RF-gain adjustable
 * AGC is the normal mode , `RF Gain` overrides it
