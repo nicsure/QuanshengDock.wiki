@@ -111,10 +111,27 @@ This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 * Left bottum (2x); the _**Programming cable**_
 * Right bottum (2x); the _**External Microphone**_
 
-## Bluetooth
-First experiments ....
 
-## ... next ... ?
+<br>
+
+## ... Next ??? ... Yes here a new creation ... 
+
+<br>
+
+## GAIOA - Ghetto All In One Abomination
+It's a combination of easily sourced; off the shelf parts that will function in just the same way as an AIOC but not in such a small elegant package. But seeing as obtaining an AIOC seems tricky, an alternative that anyone can source and build seems like a good compromise.
+
+This is my initial schematic for the GAIOA
+
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/5f277dd3-8132-4ede-9646-2e3ceb2de0a1" hspace="30" >
+
+And here is the mockup of the connections on the radio side jack plugs. 
+
+<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b654593-96ad-4ded-97f7-9d44642f12d5" hspace="30" >
+
+A mockup of the PC side jacks will be done in short order.
+
+<br>
 
 # Schematic drawing
 Ludwich66 is [documenting this project on his Wiki](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Quansheng%E2%80%90Dock)
