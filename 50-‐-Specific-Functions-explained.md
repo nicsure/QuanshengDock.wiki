@@ -50,7 +50,7 @@ XVFO channels can now define _**a range of frequencies**_ for the scanner. To do
 
 * Create a channel with a split frequency, the RX frequency is the start of the range, the TX frequency is the end
 * It will scan through the range in steps defined by whatever the step is set to.
-* When saving the channel save it with a name that starts with `RANGE` (must be upper case)
+* When saving the channel save it with a name that starts with `RANGE` (must be UPPER CASE)
 * Scanning of Multiple RANGE(s) also works.
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/252ca909-00d5-4595-8eee-e644005e7f67)" hspace="30" >
 
