@@ -39,7 +39,7 @@
 # XVFO functions
 
 ## 4 VFO's
-* The XVFO now has 4 distinct VFOs, A, B, C and D. 
+* The XVFO now has 4 distinct VFOs, `A`, `B`, `C` and `D`. 
 * Swap between these with the `VFO` button or with the `Tab` key on the keyboard. 
 * _**Watch and Respond**_ mode is also available with these.
 
