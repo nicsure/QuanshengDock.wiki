@@ -127,7 +127,7 @@ This is my initial schematic for the GAIOA
 
 And here is the mockup of the connections on the radio side jack plugs. 
 
-<img width="550" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b654593-96ad-4ded-97f7-9d44642f12d5" hspace="30" >
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b654593-96ad-4ded-97f7-9d44642f12d5" hspace="30" >
 
 A mockup of the PC side jacks will be done in short order.
 
