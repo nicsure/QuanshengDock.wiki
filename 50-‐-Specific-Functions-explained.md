@@ -62,6 +62,10 @@ _and also:_ **Monitor message in scan window now displays the actual frequency b
 
 That looks like this 
 
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/34ccfdbc-3460-48db-8cd2-f48d758d951c)" hspace="30" >
+
+But have a LOOK at THIS .... it all works 
+
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/a0ea0692-e4e3-4d19-b9c0-3b898abbb130)" hspace="30" >
 
 ## AGC or RF-gain adjustable
