@@ -79,6 +79,9 @@ But have a LOOK at THIS .... it all works
 ##  Keyboard keys assignment
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
      * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan.
+
+<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b4678dc-2813-4112-b90e-61cba647fdb7)" hspace="65" >
+
 - `Esc` stops scanning
 
 # Demo video's
