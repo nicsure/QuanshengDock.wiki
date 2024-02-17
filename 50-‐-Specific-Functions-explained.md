@@ -38,6 +38,11 @@
 
 # XVFO functions
 
+## 4 VFO's
+* The XVFO now has 4 distinct VFOs, A, B, C and D. 
+* Swap between these with the `VFO` button or with the `Tab` key on the keyboard. 
+* _**Watch and Respond**_ mode is also available with these.
+
 ## RANGE memory channel
 XVFO channels can now define _**a range of frequencies**_ for the scanner. To do this:
 
@@ -76,7 +81,9 @@ But have a LOOK at THIS .... it all works
 ## DTMF decoding
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2631ac5b-69c2-4f44-b1e3-c7222a6100b5)" hspace="30" >
 
-##  Keyboard keys assignment
+##  Keyboard key-assignment
+- `A B C D` select distinct VFO: A, B, C or D. 
+- `PgUp` and `PgDown` selecting/change presets/channels, like the lower rotary encoder 
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
      * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan.
 
