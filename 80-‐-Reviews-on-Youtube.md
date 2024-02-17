@@ -2,7 +2,7 @@
 
 Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_ 
 
-[![NIC- 16-02-2024](https://www.youtube.com/watch?v=UwTz5wricmY&list=PL68-sSojEohOLVkdYSZ6y_EB8FymUoB7_)](https://www.youtube.com/@nicsure/videos)
+[![NIC- 16-02-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/46382bae-24d7-4b86-a852-b4739e6a0327)](https://www.youtube.com/watch?v=UwTz5wricmY&list=PL68-sSojEohOLVkdYSZ6y_EB8FymUoB7_)
 
 # AIOC works fine with QS-Dock
 * [Ham Radio DX](https://www.youtube.com/watch?v=vgVocQpSF7s)
