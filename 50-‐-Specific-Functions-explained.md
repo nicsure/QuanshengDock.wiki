@@ -102,7 +102,8 @@ But have a LOOK at THIS .... it all works
 
 # Demo video's
 
-The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc)
+The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc). 
+
 All functions are explained and demonstrated.
 
 [On page 80 - are all the video's](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
