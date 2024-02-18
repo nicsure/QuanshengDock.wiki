@@ -103,7 +103,8 @@ But have a LOOK at THIS .... it all works
 ## Next release will have
 - `F` FM Wide/Narrow toggle
 - `G` Mic gain
-- `S` Toggle squelch mode, (same function as clicking the button)
+- `Q` or `S` ???????? toggle squelch open/close, (same function as clicking the button)
+- `P` or `p` for vary Power
 
 # Demo video's
 
