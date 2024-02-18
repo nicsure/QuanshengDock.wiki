@@ -50,6 +50,12 @@ Select Settings - Left below =>
 
 * Now when you press PTT, the radio will display **TX DISABLE** because _transmission is blocked on that frequency_.
 
+# Keyboard key-assignment
+- `Q` is Squelch open
+- `W` scan up
+- `Numbers` entering memory channel or VFO-frequency
+- `ENTER` activate Menu
+
 # And all the other functionality
 
 <br>
