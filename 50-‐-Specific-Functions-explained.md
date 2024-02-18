@@ -100,6 +100,11 @@ But have a LOOK at THIS .... it all works
 
 - `Esc` stops scanning
 
+## Next release will have
+- `F` FM Wide/Narrow toggle
+- `G` = Mic gain
+- `S` = Toggle squelch mode, (same function as clicking the button)
+
 # Demo video's
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc). 
