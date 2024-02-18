@@ -85,6 +85,13 @@ But have a LOOK at THIS .... it all works
 - `A B C D` select distinct VFO: A, B, C or D. 
 - `Tab` swap between the VFO's. Or use `VFO` on the screen
 - `PgUp` and `PgDown` selecting/change presets/channels. Or use `lower rotary encoder` on the screen 
+- `W` bandwidth
+- `M` modulation
+- `.` `,` or `*`  decimal separator
+- `Numbers` and `.` for entering frequency
+- `Case DTMF` keys give the corresponding tones (0..9  A..D * #)
+- `ENTER` accept (possible) entered numbers
+- `DEL` and `-` delete entered _numbers_ "." or "*"
 - `Arrow` change VFO frequency
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
      * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan.
