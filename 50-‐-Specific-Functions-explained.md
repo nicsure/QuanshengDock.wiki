@@ -82,7 +82,7 @@ But have a LOOK at THIS .... it all works
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2631ac5b-69c2-4f44-b1e3-c7222a6100b5)" hspace="30" >
 
 ##  Keyboard key-assignment
-- `A B C D` select distinct VFO: A, B, C or D. 
+- `A B C D` select distinct VFO: A, B, C or D
 - `Tab` swap between the VFO's. Or use `VFO` on the screen
 - `PgUp` and `PgDown` selecting/change presets/channels. Or use `lower rotary encoder` on the screen 
 - `W` bandwidth
@@ -94,7 +94,7 @@ But have a LOOK at THIS .... it all works
 - `DEL` and `-` delete entered _numbers_ "." or "*"
 - `Arrow` change VFO frequency
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
-     * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan.
+     * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan
 
 <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b4678dc-2813-4112-b90e-61cba647fdb7)" hspace="65" >
 
@@ -102,7 +102,7 @@ But have a LOOK at THIS .... it all works
 
 # Demo video's
 
-The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc).
+The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc)
 All functions are explained and demonstrated.
 
 [On page 80 - are all the video's](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
