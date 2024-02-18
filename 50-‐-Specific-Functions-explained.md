@@ -86,7 +86,7 @@ But have a LOOK at THIS .... it all works
 - `Tab` swap between the VFO's. Or use `VFO` on the screen
 - `PgUp` and `PgDown` selecting/change presets/channels. Or use `lower rotary encoder` on the screen 
 - `W` bandwidth
-- `M` modulation
+- `M` modulation mode
 - `.` `,` or `*`  decimal separator
 - `Numbers` and `.` for entering frequency
 - `Case DTMF` keys give the corresponding tones (0..9  A..D * #)
