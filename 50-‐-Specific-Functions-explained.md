@@ -1,16 +1,21 @@
 # What's all included in the QS-Dock program
 
 ## Features
-- Enhanced preset/channel scanner.
+- Enhanced preset/channel scanner
 - Hardware level VFO (experimental)
 - Enhanced LCD display cloning. Font and color selection.
 - Channel Editor with ability to adjust multiple channels simultaneously. [See video](https://youtu.be/F-0XeIchMQg?t=65)
-- RepeaterBook Integration.
-- Spectrum Analyzer with monitor mode.
-- Waterfall display.
-- Audio passthrough.
+- RepeaterBook Integration
+- Spectrum Analyzer with monitor mode
+- Waterfall display
+- Audio passthrough
 
 ## Recent Changes
+- Various Keyboard shortcuts added
+- Reordering of channels in a scan list
+- Scanner windows now follow LCD colour settings
+- CAT Control via real or virtual serial port (currently only frequency adjustment)
+- Connect to a networked radio hosted via QDNH
 - Messenger
 - XVFO CW Mode
 - CHIRP Fix
