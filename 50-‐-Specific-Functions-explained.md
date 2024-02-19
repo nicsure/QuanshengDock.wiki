@@ -89,13 +89,19 @@ But have a LOOK at THIS .... it all works
 
 ##  Keyboard key-assignment
 - `A B C D` select distinct VFO: A, B, C or D
-- `Tab` swap between the VFO's. Or use `VFO` on the screen
+- `Tab` swap between the _**VFO's**_. Or use `VFO` on the screen
 - `PgUp` and `PgDown` selecting/change presets/channels. Or use `lower rotary encoder` on the screen 
-- `W` bandwidth
-- `M` modulation mode
+- `Q` toggle _**squelch**_ open/close 
+- `S` toggle _**squelch setting**_ (SQ-1 ..- 4 or -R) (Same function as clicking the button)
+- `W` _**bandwidth**_
+- `F` FM _**Wide/Narrow**_ toggle
+- `G` _**Mic**_ gain
+- `T` pressed during transmit (PTT active), sends 1 second _**1750Hz tone**_
+- `M` _**modulation**_ mode
+- `P` for vary _**Power**_
 - `.` `,` or `*`  decimal separator
 - `Numbers` and `.` for entering frequency
-- `Case DTMF` keys give the corresponding tones (0..9  A..D * #)
+- `Case DTMF` keys give the corresponding _**DTMF-tones **_(0..9  A..D * #)
 - `ENTER` accept (possible) entered numbers
 - `DEL` and `-` delete entered _numbers_ "." or "*"
 - `Arrow` change VFO frequency
@@ -105,14 +111,6 @@ But have a LOOK at THIS .... it all works
 <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b4678dc-2813-4112-b90e-61cba647fdb7)" hspace="65" >
 
 - `Esc` stops scanning
-
-## Next release will have 0.32.16q
-- `F` FM Wide/Narrow toggle
-- `G` Mic gain
-- `Q` toggle squelch open/close 
-- `S` toggle squelch setting (SQ-1 ..- 4 or -R) (Same function as clicking the button)
-- `P` for vary Power
-- `T` pressed during transmit (PTT active), sends 1 second 1750Hz tone
 
 # Demo video's
 
