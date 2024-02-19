@@ -106,10 +106,11 @@ But have a LOOK at THIS .... it all works
 
 - `Esc` stops scanning
 
-## Next release will have
+## Next release will have 0.32.16q
 - `F` FM Wide/Narrow toggle
 - `G` Mic gain
-- `Q` or `S` ???????? toggle squelch open/close, (same function as clicking the button)
+- `Q` toggle squelch open/close 
+- `S` toggle squelch setting (SQ-1 ..- 4 or -R) (Same function as clicking the button)
 - `P` or `p` for vary Power
 - `T` pressed during transmit (PTT active), sends 1 second 1750Hz tone
 
