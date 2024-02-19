@@ -111,7 +111,7 @@ But have a LOOK at THIS .... it all works
 - `G` Mic gain
 - `Q` toggle squelch open/close 
 - `S` toggle squelch setting (SQ-1 ..- 4 or -R) (Same function as clicking the button)
-- `P` or `p` for vary Power
+- `P` for vary Power
 - `T` pressed during transmit (PTT active), sends 1 second 1750Hz tone
 
 # Demo video's
