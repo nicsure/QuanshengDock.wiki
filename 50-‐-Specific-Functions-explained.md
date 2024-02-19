@@ -16,6 +16,7 @@
 - Scanner windows now follow LCD colour settings
 - CAT Control via real or virtual serial port (currently only frequency adjustment)
 - Connect to a networked radio hosted via QDNH
+- DTMF decoding implemented
 - Messenger
 - XVFO CW Mode
 - CHIRP Fix
