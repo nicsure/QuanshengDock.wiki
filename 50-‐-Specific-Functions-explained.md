@@ -119,7 +119,7 @@ But have a LOOK at THIS .... it all works
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6460c57f-a9ec-4d68-9a7e-b8b545def5aa)" hspace="30" >
 
-* A unique file (in CSV-format) is created in the directory ...Documents\QuanshengDock\**scanlogs**, with the extension .CSV
+* A unique file (in CSV-format) is created in the directory ...Documents\QuanshengDock\scanlogs, with the extension .CSV
 
 * After closing Q-dock, the file can be inserted into Excel for analysis
 
