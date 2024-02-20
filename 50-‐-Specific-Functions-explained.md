@@ -11,6 +11,7 @@
 - Audio passthrough
 
 ## Recent Changes
+- Logging received frequency (in CSV-format)
 - Various Keyboard shortcuts added
 - Reordering of channels in a scan list
 - Scanner windows now follow LCD colour settings
