@@ -113,6 +113,18 @@ But have a LOOK at THIS .... it all works
 
 - `Esc` stops scanning
 
+## Logging received frequency (in CSV-format)
+
+Can be activated in Settings. 
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6460c57f-a9ec-4d68-9a7e-b8b545def5aa)" hspace="30" >
+
+A unique file (in CSV-format) is created in the directory ...Documents\QuanshengDock\**scanlogs**, with the extension .CSV
+
+After closing Q-dock, the file can be inserted into Excel for analysis
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/26c26c86-dd5d-4964-84e7-3416fee6f8da)" hspace="30" >
+
 # Demo video's
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc). 
