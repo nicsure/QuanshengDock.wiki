@@ -25,7 +25,7 @@ More info of [The project Dire Wolf on Github](https://github.com/wb2osz/direwol
 >* [Direwolf](https://github.com/wb2osz/direwolf/releases)
 >* Null-modem emulator: The virtual serial port (driver for Windows) [com0com](https://sourceforge.net/projects/com0com/)
 
-# QDNH QD-Network Host
+# QDNH Quansheng Dock Network Host
 _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.com/nicsure/QDNH) that allows the radio to be hosted on a network (even over the internet) which Quansheng Dock can then connect to.
 
 * QDNH is a cross-platform core .NET console application and should run on any platform that supports the .NET 6 runtime. Possibly even a Raspberry Pi
