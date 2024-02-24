@@ -41,7 +41,7 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
    * Then go to menu **Build** and select "Build Solution" (Ctrl+Shift+B)
    * If there are _missing dependencies_ it will prompt to install them, so there's no need to get lost in the installation, you can pretty much just select all the defaults
    * Then it will compile 
-   * After that _browse the source code folder_ and fine .\QDNH\bin\Release\net6.0\ and the _**binaries**_ are in there.
+   * After that _browse the source code folder_ and find .\QDNH\bin\Release\net6.0\ and the _**binaries**_ are in there.
 
 <br>
 
