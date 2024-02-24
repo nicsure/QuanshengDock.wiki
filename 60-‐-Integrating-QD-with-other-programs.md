@@ -34,6 +34,10 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/15c84c1b-0a87-4058-b3e1-277a08aaf6b3" hspace="40" >
 
+When QDNH is started the screen looks like this
+
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/87465b4a-d108-4174-a251-9ab7539067b3" hspace="40" >
+
 * _More info will come..._
 
 
