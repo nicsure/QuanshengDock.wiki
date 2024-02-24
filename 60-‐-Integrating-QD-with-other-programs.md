@@ -40,6 +40,7 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
    * When VS is fully loaded, see the dropdown at the top that says "Debug", change that to "Release", 
    * Then go to menu "Build" and select "Build Solution". 
    * Then it will compile. 
+   * If there are missing dependencies it will prompt to install them, so there's no need to get lost in the installation, you can pretty much just select all the defaults.
    * After that browse the source code folder and fine .\QDNH\bin\Release\net6.0\ and the binaries are in there.
 
 <br>
