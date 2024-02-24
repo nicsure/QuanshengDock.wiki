@@ -30,7 +30,7 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 
 * QDNH is a cross-platform core .NET console application and should run on any platform that supports the .NET 6 runtime. Possibly even a Raspberry Pi
 
-* With Settings of QS-Dock some extra settings are included: QDNH-Host. -Port, -Password
+* With Settings of QS-Dock some extra settings are included: **QDNH-Host. -Port, -Password**
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/15c84c1b-0a87-4058-b3e1-277a08aaf6b3" hspace="40" >
 
