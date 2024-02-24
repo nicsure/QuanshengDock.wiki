@@ -38,6 +38,10 @@ When QDNH is started the screen looks like this
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/87465b4a-d108-4174-a251-9ab7539067b3" hspace="40" >
 
+And an `?` gives
+
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
+
 * _More info will come..._
 
 
