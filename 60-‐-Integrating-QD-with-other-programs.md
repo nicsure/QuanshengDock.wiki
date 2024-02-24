@@ -38,32 +38,29 @@ When QDNH is started the screen looks like this
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/87465b4a-d108-4174-a251-9ab7539067b3" hspace="40" >
 
-Quansheng Dock Network Host 0.01.02q
+*  Quansheng Dock Network Host 0.01.02q
 
-(* shows currently selected)
-
-* Available input devices
-* Available output devices
-* Available serial ports
-* Network Ports
-* Login Password is NOT SET
-* Audio Latency
-* Enter Command (? for help) # ?
-
-And the `?` gives
+    (* shows currently selected)
+   * Available input devices
+   * Available output devices
+   * Available serial ports
+   * Network Ports
+   * Login Password is NOT SET
+   * Audio Latency
+   * Enter Command (? for help) # ?
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
 
-* I n             Change input audio device number
-* O n             Change output audio device number
-* S n             Change serial port device number
-* N port          Change network ports
-* P newpassword   Set login password
-* P none          Clear login password
-* L milliseconds  Set audio latency
-* Q               Quit program
+* And the `?` gives
+   * `I n` - Change input audio device number
+   * `O n` - Change output audio device number
+   * `S n` - Change serial port device number
+   * `N port` - Change network ports
+   * `P newpassword` - Set login password
+   * `P none` - Clear login password
+   * `L milliseconds` - Set audio latency
+   * `Q` - Quit program
 
 * _More info will come..._
-
 
 # ? What will be next ?
