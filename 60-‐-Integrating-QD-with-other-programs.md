@@ -36,12 +36,12 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a8bf5cd-2296-4cd6-b4be-70565331c857" hspace="65" >
 
 * Or just... for an easy way to make an executable. _If you have VS installed_. 
-   * All you need to do is double click the solution file of the project (*.sln) 
-   * When VS is fully loaded, see the dropdown at the top that says "Debug", change that to "Release", 
-   * Then go to menu "Build" and select "Build Solution". 
-   * If there are missing dependencies it will prompt to install them, so there's no need to get lost in the installation, you can pretty much just select all the defaults.
-   * Then it will compile. 
-   * After that browse the source code folder and fine .\QDNH\bin\Release\net6.0\ and the binaries are in there.
+   * All you need to do is double click the _**solution file**_ of the project (*.sln) 
+   * When VS is fully loaded, see the _dropdown_ at the top that says `Debug`, change that to `Release` 
+   * Then go to menu **Build** and select "Build Solution" (Ctrl+Shift+B)
+   * If there are _missing dependencies_ it will prompt to install them, so there's no need to get lost in the installation, you can pretty much just select all the defaults
+   * Then it will compile 
+   * After that _browse the source code folder_ and fine .\QDNH\bin\Release\net6.0\ and the binaries are in there.
 
 <br>
 
