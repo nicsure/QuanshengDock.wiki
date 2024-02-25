@@ -81,7 +81,7 @@ When QDNH is started the screen looks like this
 * In Settings of Q-Dock some extra settings are included: 
    * `QDNH` Radio Serial Port
    * `QDNH-Host` - IP-address of the computer where is radio is connected and _QDNH is running_
-   * `Port-Host` - Network port
+   * `Port-Host` - Network port (s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
    * `Password-Host` 
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/aa285bc7-008f-49e2-a14e-65cdea8fbd8c" hspace="40" >
