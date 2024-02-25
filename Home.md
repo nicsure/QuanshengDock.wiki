@@ -16,7 +16,7 @@ _Feel free to read along_
 
 
 
-The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_**QS-Dock**_)
+The purpose of this Wiki is an _Online manual for the Quansheng-Dock_ project (_**Q-Dock**_)
 
 On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
@@ -48,7 +48,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 # Disclaimer
 This is all a hobby. Also maintaining and updating the Wiki.
 
-QS-Dock is a hobby project. A fun and voluntary job to create great functionality with the radio in combination with your PC.
+Q-Dock is a hobby project. A fun and voluntary job to create great functionality with the radio in combination with your PC.
 The functionality is created using PC software and radio firmware that controls hardware components of the radio.
 
 These are the ideas and insights from this development project and they are shared so that not only we but also you can enjoy the possibilities that arise.
