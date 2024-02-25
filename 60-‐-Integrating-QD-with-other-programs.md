@@ -79,14 +79,14 @@ When QDNH is started the screen looks like this
 
 ### QD-settings
 * With Settings of QS-Dock some extra settings are included: 
-   * QDNH virtual Radio serial port
+   * QDNH Radio Serial Port
    * QDNH-Host
    * Port-Host
    * Password-Host
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/aa285bc7-008f-49e2-a14e-65cdea8fbd8c" hspace="40" >
 
-* `QDNH` is the remote connected Radio
+* `QDNH` for connection to the remote radio via this _virtual Radio Serial Port_ 
 * `QDNH Host` - Configure the ip-address of the computer where is radio is connected and QDNH is running
 
 * _More info will come..._
