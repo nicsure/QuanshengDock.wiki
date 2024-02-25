@@ -45,14 +45,14 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
    * Then it will compile 
    * After that _browse the source code folder_ and find .\QDNH\bin\Release\net6.0\ and the _**binaries**_ are in there.
 
-
-## QD-settings
+## Configuration 
+### QD-settings
 * With Settings of QS-Dock some extra settings are included: **QDNH-Host. -Port, -Password**
 * `QDNH Host` - Configure the ip-address of the computer where is radio is connected and QDNH is running
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/15c84c1b-0a87-4058-b3e1-277a08aaf6b3" hspace="40" >
 
-## QDNH configuration
+### QDNH configuration
 When QDNH is started the screen looks like this
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/87465b4a-d108-4174-a251-9ab7539067b3" hspace="40" >
