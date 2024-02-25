@@ -48,7 +48,7 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 
 ## QD-settings
 * With Settings of QS-Dock some extra settings are included: **QDNH-Host. -Port, -Password**
-* Configure the ip-address of the computer where is radio is connected and QDNH is running
+* `Host` - Configure the ip-address of the computer where is radio is connected and QDNH is running
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/15c84c1b-0a87-4058-b3e1-277a08aaf6b3" hspace="40" >
 
