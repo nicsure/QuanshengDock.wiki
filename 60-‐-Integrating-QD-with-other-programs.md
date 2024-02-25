@@ -71,7 +71,7 @@ When QDNH is started the screen looks like this
    * `I n` - Change input audio device number
    * `O n` - Change output audio device number
    * `S n` - Change serial port device number
-   * `N port` - Change network ports
+   * `N port` - Change network port(s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
    * `P newpassword` - Set login password
    * `P none` - Clear login password
    * `L milliseconds` - Set audio latency
@@ -81,7 +81,7 @@ When QDNH is started the screen looks like this
 * In Settings of Q-Dock some extra settings are included: 
    * `QDNH` Radio Serial Port
    * `QDNH-Host` - IP-address of the computer where is radio is connected and _QDNH is running_
-   * `Port-Host` - Network port (s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
+   * `Port-Host` - Network port (s)
    * `Password-Host` 
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/aa285bc7-008f-49e2-a14e-65cdea8fbd8c" hspace="40" >
