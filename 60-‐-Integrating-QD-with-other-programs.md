@@ -88,7 +88,7 @@ When QDNH is started the screen looks like this
 
 * `QDNH` for connection to the remote radio via this _virtual Radio Serial Port_ 
 * `QDNH Host` - Configure the IP-address of the computer where is radio is connected and _QDNH is running_
-  * To test locally. Run QDNH locally and use for IP-asdress 127.0.0.1
+  * To test locally with 1 PC. Run QDNH locally and use for IP-address **127.0.0.1**
 
 * _More info will come..._
 
