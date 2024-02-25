@@ -56,6 +56,10 @@ Select Settings - Left below =>
 - `Numbers` entering memory channel or VFO-frequency
 - `ENTER` activate Menu
 
+# Run QD from remote PC
+
+Is possible with [QD Network Host (QDNH)](https://github.com/nicsure/QuanshengDock/wiki/60-%E2%80%90-Integrating-QD-with-other-programs#network-host-for-qd---qdnh) running on PC attached to the radio
+
 # And all the other functionality
 
 <br>
