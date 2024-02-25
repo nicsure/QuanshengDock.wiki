@@ -31,8 +31,8 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 * QDNH is a cross-platform core .NET console application and should run on any platform that supports the .NET 6 runtime. Possibly even a Raspberry Pi
 
 
-#@ How2 make the bin-files (.exe)
-* So to use this, you have to have to compile it yourself
+## Make the executable yourself - how2
+* To use this, you have to have to compile it yourself
    * Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/features/net-development) `Community 2022`
    * Start than Visual Studio Installer and activate .NET compiler 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a8bf5cd-2296-4cd6-b4be-70565331c857" hspace="65" >
