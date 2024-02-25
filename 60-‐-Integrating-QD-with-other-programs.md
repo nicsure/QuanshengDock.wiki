@@ -30,6 +30,8 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 
 * QDNH is a cross-platform core .NET console application and should run on any platform that supports the .NET 6 runtime. Possibly even a Raspberry Pi
 
+* QDNH is a program that accesses the network and is therefore seen detected as false-positive malware. This in and of itself is not uncommon and happens. So to use QDNH, you're going to have to review [the source code](https://github.com/nicsure/QDNH/releases) to confirm it is malware free and compile it yourself (see next chapter)
+
 
 ## Make the executable yourself - how2
 * To use this, you have to have to compile it yourself
