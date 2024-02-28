@@ -25,13 +25,13 @@ _Quansheng Dock Network Host_ is [extra QD-project from Nicsure](https://github.
 ### QDNH configuration
 When QDNH is started the screen looks like this
 
-<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/87465b4a-d108-4174-a251-9ab7539067b3" hspace="40" >
+<img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/11039deb-a1a8-434e-b835-97ab766e3fe4" hspace="40" >
 
 * It show a set of parameters that can be selected and configured
 * The parameters marked with `NH` are used to configure QDNH
 * The parameters marked with `QD` Must be taken over and configured in QD
 
-*  Quansheng Dock Network Host 0.01.02q
+   *  Quansheng Dock Network Host 0.01.02q
 
     (* shows currently selected)
    * Available input devices (NH)
