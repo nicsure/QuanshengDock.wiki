@@ -40,7 +40,7 @@ When QDNH is started the screen looks like this
    * Local Hostname `QD` or _determine and use the local IP number_
    * Login Password `QD`
    * Audio Latency `QD`
-   * Enter Command (? for help) # ?
+   * Enter Command (? for help) # ? _see next screen_
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
 
