@@ -27,7 +27,7 @@ When QDNH is started the screen looks like this
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/30258197-9f4b-4245-ba5d-6955cd4b7065" hspace="40" >
 
-* It show a set of parameters that can be selected and configured
+* It shows the set of parameters that can be selected and configured for the connection between NH and QD
 * Parameters marked with `NH` are used to configure QDNH
 * Parameters marked with `QD` must be taken over and configured in QD
 
