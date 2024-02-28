@@ -38,18 +38,19 @@ When QDNH is started the screen shows the set of parameters that can be _selecte
   * Login Password 
   * Audio Latency 
 
-   * Enter Command (? for help) # `?` _see next screen_
+* Enter Command (? for help) # `?` _see next screen_
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
 
-   * `I n` - Change input audio device number
-   * `O n` - Change output audio device number
-   * `S n` - Change serial port device number
-   * `N port` - Change network port(s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
-   * `P newpassword` - Set login password
-   * `P none` - Clear login password
-   * `L milliseconds` - Set audio latency
-   * `Q` - Quit program
+* To modifi type the `L`etter and ans `space` and a `value`
+  * `I n` - Change input audio device number
+  * `O n` - Change output audio device number
+  * `S n` - Change serial port device number
+  * `N port` - Change network port(s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
+  * `P newpassword` - Set login password
+  * `P none` - Clear login password
+  * `L milliseconds` - Set audio latency
+  * `Q` - Quit program
 
 ### QD-settings
 * In Settings of Q-Dock some extra settings are included: 
