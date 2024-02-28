@@ -42,7 +42,7 @@ When QDNH is started the screen shows the set of parameters that can be _selecte
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
 
-* To modifi type the `L`etter and ans `space` and a `value`
+* To modify type the **L**etter a _space_ and a **value**
   * `I n` - Change input audio device number
   * `O n` - Change output audio device number
   * `S n` - Change serial port device number
