@@ -28,20 +28,21 @@ When QDNH is started the screen looks like this
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/30258197-9f4b-4245-ba5d-6955cd4b7065" hspace="40" >
 
 * It shows the set of parameters that can be selected and configured for the connection between NH and QD
-* Parameters marked with `NH` are used to configure QDNH
-* Parameters marked with `QD` must be taken over and configured in QD
+
+* Parameters to configure QDNH
    * Available input devices `NH`
    * Available output devices `NH`
    * Available serial ports `NH`
-   * Network Ports `QD`
-   * Local Hostname `QD` or _determine and use the local IP number_
-   * Login Password `QD`
-   * Audio Latency `QD`
-   * Enter Command (? for help) # ? _see next screen_
+* Parameters to take over and configure in QD
+   * Network Ports 
+   * Local Hostname or _determine and use the local IP number_
+   * Login Password 
+   * Audio Latency 
+
+   * Enter Command (? for help) # `?` _see next screen_
 
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/88d903da-bdcc-44be-a59f-0059636b6ea1" hspace="40" >
 
-* And the `?` gives
    * `I n` - Change input audio device number
    * `O n` - Change output audio device number
    * `S n` - Change serial port device number
