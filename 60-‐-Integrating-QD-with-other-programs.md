@@ -96,4 +96,4 @@ More info of [The project Dire Wolf on Github](https://github.com/wb2osz/direwol
 >* [Direwolf](https://github.com/wb2osz/direwolf/releases)
 >* Null-modem emulator: The virtual serial port (driver for Windows) [com0com](https://sourceforge.net/projects/com0com/)
 
-# ? What will be next ?
+# What will be next ?
