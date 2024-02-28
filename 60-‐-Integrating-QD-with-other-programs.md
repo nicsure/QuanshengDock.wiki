@@ -31,6 +31,7 @@ When QDNH is started the screen shows the set of parameters that can be _selecte
    * Available input devices 
    * Available output devices 
    * Available serial ports 
+
 * Parameters to take over and configure in `QD` 
    * Network Ports 
    * Local Hostname or _determine and use the local IP number_
