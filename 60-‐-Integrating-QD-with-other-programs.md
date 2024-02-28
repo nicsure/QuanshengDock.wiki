@@ -28,8 +28,8 @@ When QDNH is started the screen looks like this
 <img width="400" src="https://github.com/nicsure/QuanshengDock/assets/148579604/11039deb-a1a8-434e-b835-97ab766e3fe4" hspace="40" >
 
 * It show a set of parameters that can be selected and configured
-* The parameters marked with `NH` are used to configure QDNH
-* The parameters marked with `QD` Must be taken over and configured in QD
+* Parameters marked with `NH` are used to configure QDNH
+* Parameters marked with `QD` must be taken over and configured in QD
 
    *  Quansheng Dock Network _Host versionnumber_
    * (* shows currently selected)
