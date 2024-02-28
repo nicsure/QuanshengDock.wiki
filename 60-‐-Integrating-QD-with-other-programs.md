@@ -30,9 +30,6 @@ When QDNH is started the screen looks like this
 * It shows the set of parameters that can be selected and configured for the connection between NH and QD
 * Parameters marked with `NH` are used to configure QDNH
 * Parameters marked with `QD` must be taken over and configured in QD
-
-   *  Quansheng Dock Network _Host versionnumber_
-   * (* shows currently selected)
    * Available input devices `NH`
    * Available output devices `NH`
    * Available serial ports `NH`
