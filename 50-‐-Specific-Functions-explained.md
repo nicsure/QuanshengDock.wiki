@@ -111,7 +111,7 @@ But have a LOOK at THIS .... it all works
 - `Numbers` and `.` for entering frequency
 - `Case DTMF` keys give the corresponding _**DTMF-tones **_(0..9  A..D * #)
 - `ENTER` accept (possible) entered numbers
-- `BACKSPACE` and `-` delete entered _numbers_ "." or "*" 
+- `BACKSPACE` and `-` (_Numeric keypad_) delete entered _numbers_ "." or "*" 
 - `Arrow` change VFO frequency
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
      * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan
