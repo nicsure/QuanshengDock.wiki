@@ -115,7 +115,7 @@ But have a LOOK at THIS .... it all works
 - `P` for vary _**Power**_
 - `.` `,` or `*`  decimal separator
 - `Numbers` and `.` for entering frequency
-- `Case DTMF` keys give the corresponding _**DTMF tones**_ (0..9  A..D * #)
+- `Case DTMF` keys will _**start TX**_ and  give the corresponding _**DTMF tone**_ (0..9  A..D * #)
 - `ENTER` accept (possible) entered numbers
 - `BACKSPACE` and `-` (_Numeric keypad_) delete entered _numbers_ "." or "*" 
 - `Arrow` change VFO frequency
