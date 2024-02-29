@@ -98,7 +98,7 @@ But have a LOOK at THIS .... it all works
 - `F` FM _**Wide/Narrow**_ toggle; _quick select_ to _Modulation FM_ and toggle _Bandwith FM-Wide/Narrow_
 - `G` _**Mic**_ gain
 - `T` pressed during transmit (PTT active), sends 1 second _**1750Hz tone**_
-- `M` _**modulation**_ _RX-mode_ (TX-mode is always FM)
+- `M` _**modulation**_ toggle _RX-mode_ (TX-mode is always FM)
    * FM
    * AM (NO TX)
    * USB
