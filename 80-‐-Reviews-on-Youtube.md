@@ -1,6 +1,6 @@
 # Dock demo's - made by Nicsure
 
-Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_ 
+Watch the demo videos on [Dock-demo's at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_ 
 
 [![NIC- 16-02-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/46382bae-24d7-4b86-a852-b4739e6a0327)](https://www.youtube.com/watch?v=UwTz5wricmY&list=PL68-sSojEohOLVkdYSZ6y_EB8FymUoB7_)
 
@@ -16,7 +16,7 @@ Watch the demo video's on [Dock-demo's at Youtube](https://www.youtube.com/@nics
 
 * [Ham tech](https://www.youtube.com/watch?v=H3ERg-r9sSk)
 
-* [Ham tech - All his video's about Dock](https://www.youtube.com/results?search_query=HamTechRadio+dock)
+* [Ham tech - All his videos about Dock](https://www.youtube.com/results?search_query=HamTechRadio+dock)
 
 # Follow the project on the Internet
 Of course here on Github
