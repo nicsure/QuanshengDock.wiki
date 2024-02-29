@@ -139,11 +139,11 @@ But have a LOOK at THIS .... it all works
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/26c26c86-dd5d-4964-84e7-3416fee6f8da)" hspace="30" >
 
-# Demo video's
+# Demo videos
 
 The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc). 
 
 All functions are explained and demonstrated.
 
-[On page 80 - are all the video's](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
+[On page 80 - are all the videos](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
 
