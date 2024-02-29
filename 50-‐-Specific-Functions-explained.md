@@ -89,7 +89,7 @@ But have a LOOK at THIS .... it all works
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/2631ac5b-69c2-4f44-b1e3-c7222a6100b5)" hspace="30" >
 
 ## Unlock TX
-* Bij default TX is locked (see key in red circle).
+* Bij default TX is locked (see panel-key in red circle).
    * When mouse clicking on PTT button, a window that inform's that "you have to unlock TX"
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e96b1034-12f4-48fe-ad63-ece246bc792e)" hspace="30" >
