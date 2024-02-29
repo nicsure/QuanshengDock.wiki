@@ -114,7 +114,8 @@ But have a LOOK at THIS .... it all works
 - `BACKSPACE` and `-` (_Numeric keypad_) delete entered _numbers_ "." or "*" 
 - `Arrow` change VFO frequency
 - `Space` is assigned to _PTT_ (and will _Stop_ scanning)
-     * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan
+   * When **_TX is NOT enabled_**, there is **_NO reaction_** (like pressing _PTT gives popup_)
+   * During an XVFO scan, it toggles _Pause_ and _Continue_ the scan
 
 <img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0b4678dc-2813-4112-b90e-61cba647fdb7)" hspace="65" >
 
