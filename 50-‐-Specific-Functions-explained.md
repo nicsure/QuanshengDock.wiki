@@ -100,7 +100,7 @@ But have a LOOK at THIS .... it all works
 - `T` pressed during transmit (PTT active), sends 1 second _**1750Hz tone**_
 - `M` _**modulation**_ toggle _RX-mode_ (TX-mode is always FM)
    * FM
-   * AM (NO TX)
+   * AM (No TX)
    * USB
    * BYP (_just for test_)
    * RAW (_just for test_)
