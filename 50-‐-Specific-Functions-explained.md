@@ -141,9 +141,9 @@ But have a LOOK at THIS .... it all works
 
 # Demo videos
 
-The best thing you can do now is [watch the latest video](https://www.youtube.com/watch?v=0osEyeROTGc). 
+The best thing you can do now is [watch this video explaining the XVFO-basics](https://www.youtube.com/watch?v=0osEyeROTGc)
 
-All functions are explained and demonstrated.
+More specific XVFO functions are explained and demonstrated in new videos
 
-[On page 80 - are all the videos](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
+[See page 80 - All the videos](https://github.com/nicsure/QuanshengDock/wiki/80-%E2%80%90-Reviews-on-Youtube)
 
