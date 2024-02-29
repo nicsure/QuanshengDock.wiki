@@ -23,7 +23,7 @@
 - CHIRP Fix
 - Preset selector wheel
 - Watch and Respond feature
-- Mutiple VFOs A, B, C and D added
+- Multiple VFOs A, B, C and D added
 - Mouse wheel changes XVFO freq by set step when pointer is over jog wheel.
 - Individual digit adjustment with mouse wheel
 - XVFO Scanner facelift
@@ -115,7 +115,7 @@ But have a LOOK at THIS .... it all works
 - `P` for vary _**Power**_
 - `.` `,` or `*`  decimal separator
 - `Numbers` and `.` for entering frequency
-- `Case DTMF` keys give the corresponding _**DTMF-tones **_(0..9  A..D * #)
+- `Case DTMF` keys give the corresponding _**DTMF tones**_ (0..9  A..D * #)
 - `ENTER` accept (possible) entered numbers
 - `BACKSPACE` and `-` (_Numeric keypad_) delete entered _numbers_ "." or "*" 
 - `Arrow` change VFO frequency
