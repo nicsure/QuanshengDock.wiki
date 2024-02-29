@@ -95,7 +95,7 @@ But have a LOOK at THIS .... it all works
 - `Q` toggle _**squelch**_ open/close 
 - `S` toggle _**squelch setting**_ (SQ-1 ..- 4 or -R) (Same function as clicking the button)
 - `W` _**bandwidth**_
-- `F` FM _**Wide/Narrow**_ toggle
+- `F` FM _**Wide/Narrow**_ toggle; _quick select_ to _Modulation FM_ and toggle _Bandwith FM-Wide/Narrow_
 - `G` _**Mic**_ gain
 - `T` pressed during transmit (PTT active), sends 1 second _**1750Hz tone**_
 - `M` _**modulation**_ mode
