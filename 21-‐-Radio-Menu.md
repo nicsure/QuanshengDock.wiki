@@ -1,28 +1,17 @@
-# Using the Menu
-The radio can also be used disconnected. That is why it is useful to have this overview of the menu items.
+## Menu operation
 
-The radio includes a menu system that uses a short term to describe a function that can be somewhat unclear to users, especially users for whom this is their first radio. This explanation of the menu items should help all users understand each menu item.
+The menu can be accessed with the `M` button (_short press_).
 
-## Entering the Menu
-The large key labeled `M` on the radio serves to enter the menu of the radio. A short press will open the menu to the last item accessed in the menu. 
+Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted and current value for that menu item will be shown on the right. Also, at the bottom left side a number of the menu item will be shown, ranging from 01 to the highest number.
 
-## Exiting the Menu
-The large key labeled `EXIT` on the radio serves to exit the menu of the radio. A short press will exit the menu. A long press registers as a short press and exits the menu.
+To find the menu item to access, the `UP/DOWN` arrow keys may be used, or the _**menu item number**_ (see lists below) may be entered on the numeric keypad. For instance, to access the `Demodu` - **demodulator mode**  a number 14 can be entered on the keypad.
 
-## Selecting a Menu Item
-Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted. The currently selected value for that menu item will be shown on the right. Also, at the bottom of the left-hand side is shown the number of the menu item, ranging from 01 to highest number (originally 51 and now upto 61 and with Hidden-menu up to 70). 
+Once the desired menu item is highlighted, pressing the `M`enu key will enter into that menu item.
 
-To find the menu item to access, the `UP/DOWN`arrow keys may be used, or the **_menu item number_** (see lists below) may be entered on the numeric keypad. For instance, to access the VOX settings, the down arrow can be pressed 57 times, or the number 57 can be entered on the keypad.
+Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
 
 ## Tip
 I would like to refer to setting **33.`ChDisp`-channel display** style which can be set to `name + frequency`
-
-## Accessing a Menu Item
-Once the desired menu item is highlighted, pressing the `M`enu key will enter into that menu item.
-
-
-## Adjusting a Menu Item
-Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
 
 # Main menu
 
