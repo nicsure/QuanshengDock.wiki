@@ -235,7 +235,7 @@ CREDITS: https://github.com/Tunas1337/UV-K5-Modded-Firmwares#even-bigger-warning
 
 ### How to unlock TX on all bands
 
-1. Go to [hidden menu](https://github.com/nicsure/QuanshengDock/wiki/21-%E2%80%90-Radio-Menu#hidden-menu)
+1. Go to [hidden menu](https://github.com/nicsure/QuanshengDock/wiki/20-%E2%80%90-The-radio-firmware#hidden-menu)
 1. Enter menu `F-Lock`
 1. Choose option `UNLOCK ALL`
 1. Repeat steps 2-3 10 times. Do it carefully, if you confirm any other option in the process counter will get zeroed and you will have to repeat that 10 times more.
