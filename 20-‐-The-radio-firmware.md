@@ -202,7 +202,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * VFO - removes only channel settings
    * ALL - resets all radio settings
 
-# TX on all bands
+## TX on all bands
 
 ### Warning
 
