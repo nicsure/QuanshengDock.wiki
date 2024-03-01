@@ -219,7 +219,7 @@ This option won't give you ability to transmit in any other modulation than FM, 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
 
-<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9a25e8a3-c96a-4f71-af76-8cd732e6758b" hspace="40" >
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9a25e8a3-c96a-4f71-af76-8cd732e6758b" hspace="0" >
 
 - 27.254MHz -> **228 microwatts**
 - 54 Mhz -> 2.4 milliwatts
