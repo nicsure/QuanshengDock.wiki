@@ -1,4 +1,6 @@
 # Using the Menu
+The radio can also be used disconnected. That is why it is useful to have this overview of the menu items.
+
 The radio includes a menu system that uses a short term to describe a function that can be somewhat unclear to users, especially users for whom this is their first radio. This explanation of the menu items should help all users understand each menu item.
 
 ## Entering the Menu
@@ -8,7 +10,7 @@ The large key labeled `M` on the radio serves to enter the menu of the radio. A 
 The large key labeled `EXIT` on the radio serves to exit the menu of the radio. A short press will exit the menu. A long press registers as a short press and exits the menu.
 
 ## Selecting a Menu Item
-Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted. The currently selected value for that menu item will be shown on the right. Also, at the bottom of the left-hand side is shown the number of the menu item, ranging from 01 to highest number (originally 51 and now upto 60 and with Hidden-menu up to 70). 
+Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted. The currently selected value for that menu item will be shown on the right. Also, at the bottom of the left-hand side is shown the number of the menu item, ranging from 01 to highest number (originally 51 and now upto 61 and with Hidden-menu up to 70). 
 
 To find the menu item to access, the `UP/DOWN`arrow keys may be used, or the **_menu item number_** (see lists below) may be entered on the numeric keypad. For instance, to access the VOX settings, the down arrow can be pressed 57 times, or the number 57 can be entered on the keypad.
 
@@ -102,7 +104,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 >    * A receiving channel is marked `RX` as soon as a signal is received. Other VFO/channel is blocked from RX.
 >    * With DUAL RX RESPOND, the secondary VFO/channel is marked `>` as temporarily the main channel when something is received there. 
 >    * If nothing is received after a timer of 4 seconds (`><` on screen), that status will expire.
-60 `Remote` 
+60. `Remote` 
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 # Hidden menu
@@ -111,7 +113,7 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the
 
 The number in front of the menu-item-description is an **_menu item number_** that can be used for quick selection.
 
-61. `F Lock` - sets the TX frequency band plan. 
+62. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
     * CE HAM (144-146, 430-440)
