@@ -1,3 +1,5 @@
+The radio can also be used disconnected from the PC. That is why it is useful to have this overview of the menu items
+
 ## Menu operation
 
 The menu can be accessed with the `M` button (_short press_).
