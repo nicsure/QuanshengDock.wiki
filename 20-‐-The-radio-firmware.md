@@ -80,7 +80,7 @@ Flashing firmware is possible with a separate program, but can now be done much 
 # Radio Menu
 The radio can also be used disconnected from the PC. That is why it is useful to have this overview of the menu items.
 
-The radio firmware is based on EGZumer firmware with customized functions. To free space for Q-dock the [Spectrum analyzer]is removed from the firmware
+The radio firmware is based on EGZumer firmware with customized functions. To free space for Q-dock the _**Spectrum analyzer**_ _is removed_ from the firmware
 
 ## Menu operation
 
