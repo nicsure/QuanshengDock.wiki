@@ -12,9 +12,6 @@ Once the desired menu item is highlighted, pressing the `M`enu key will enter in
 
 Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
 
-# Tip
-I would like to refer to setting **33.`ChDisp`-channel display** style which can be set to `name + frequency`
-
 # Main menu
 
 The number in front of the menu-item-description is an **_menu item number_** that can be used for quick selection.
@@ -97,6 +94,9 @@ The number in front of the menu-item-description is an **_menu item number_** th
 >    * If nothing is received after a timer of 4 seconds (`><` on screen), that status will expire.
 60. `Remote` 
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
+
+## Tip
+I would like to refer to setting **33.`ChDisp`-channel display** style which can be set to `name + frequency`
 
 # Hidden menu
 
