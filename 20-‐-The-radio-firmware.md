@@ -1,8 +1,12 @@
-The radio firmware is based on EGZumer firmware with customized functions. To free space for Q-Dock the _**Spectrum analyzer**_ _is removed_ from the firmware
+The radio firmware is based on EGZumer firmware with customized functions. 
 
 The radio _continuously listens to commands_ via the programming cable and _responds and continuously transmits the status_ such as the screen information.
 
 You will need to program the radio with the accompanying firmware found [here ](https://github.com/nicsure/quansheng-dock-fw/releases)
+
+> [!NOTE] 
+> - To free space for Q-Dock the _**Spectrum analyzer**_ _is removed_ from the firmware
+
 
 *******************************
 
@@ -214,7 +218,8 @@ This option won't give you ability to transmit in any other modulation than FM, 
 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
-![txspectrum](https://github.com/nicsure/QuanshengDock/assets/148579604/9a25e8a3-c96a-4f71-af76-8cd732e6758b)
+
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/9a25e8a3-c96a-4f71-af76-8cd732e6758b" hspace="40" >
 
 - 27.254MHz -> **228 microwatts**
 - 54 Mhz -> 2.4 milliwatts
