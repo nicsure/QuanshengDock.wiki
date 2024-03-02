@@ -176,8 +176,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 >    * A receiving channel is marked `RX` as soon as a signal is received. Other VFO/channel is blocked from RX.
 >    * With DUAL RX RESPOND, the secondary VFO/channel is marked `>` as temporarily the main channel when something is received there. 
 >    * If nothing is received after a timer of 4 seconds (`><` on screen), that status will expire.
-60. `Remote` - control [communication between radio and PC](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC) (On/Off and default ON at power-up)
-) 
+60. `Remote` - control [communication between radio and PC](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC) (On/Off and default ON at power-up) 
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ### Tip
