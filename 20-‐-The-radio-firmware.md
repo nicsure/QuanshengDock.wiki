@@ -180,7 +180,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ### Tip
-I would like to refer to setting **33.`ChDisp`-channel display** style which can be set to `name + frequency`
+Set **33.`ChDisp`-channel display** style which can be set to `name + frequency`
 
 ## Hidden menu
 
