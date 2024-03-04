@@ -146,7 +146,7 @@ But have a LOOK at THIS .... it all works
 * When VOX activates the PTT, the TX turns RED and the VOX letters turn BLUE
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/7d2aefd2-d410-4021-b7c0-74991d7c8849)" hspace="30" >
 
-* Vox sensitivity can be controlled in Settings
+* VOX Sensitivity can be controlled in Settings
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0efac558-34b0-45b1-a7ce-b9c6c05904c4)" hspace="30" >
 
 # Features are explained in videos
