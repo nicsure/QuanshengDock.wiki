@@ -1,4 +1,4 @@
-# What's all included in the QS-Dock program
+# What's all included in the Q-Dock program
 
 ## Features
 - Enhanced preset/channel scanner
@@ -10,7 +10,8 @@
 - Waterfall display
 - Audio passthrough
 
-## Recent Changes
+## Recent Changes 
+- VOX (in XVFO)
 - Logging received frequency (in CSV-format)
 - Various Keyboard shortcuts added
 - Reordering of channels in a scan list
