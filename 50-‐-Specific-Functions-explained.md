@@ -142,6 +142,13 @@ But have a LOOK at THIS .... it all works
 
 * A date, B time, C RX frequency, D modulation, E signal strength, F Channel name, G Duration
 
+## VOX
+* When VOX actives PTT, the TX is RED and the VOX letters become BLUE
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/7d2aefd2-d410-4021-b7c0-74991d7c8849)" hspace="30" >
+
+* Vox sensitivity can be controlled in Settings
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0efac558-34b0-45b1-a7ce-b9c6c05904c4)" hspace="30" >
+
 # Features are explained in videos
 
 The best thing you can do now is [watch this video explaining the XVFO-basics](https://www.youtube.com/watch?v=0osEyeROTGc)
