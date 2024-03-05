@@ -11,6 +11,8 @@
 - Audio passthrough
 
 ## Recent Changes 
+- Microphone level indicator bar (must be activated in Settings)
+- Added microphone level boost on passthrough up to 10x amplification
 - VOX (in XVFO)
 - Logging received frequency (in CSV-format)
 - Various Keyboard shortcuts added
