@@ -159,7 +159,11 @@ But have a LOOK at THIS .... it all works
 
 * Only works with _Passthrough ON_, that's what it takes the data from
 
-* Must be calibrated by yourself and should look like this
+* Must be Calibrated by yourself, with _Microphone Boost_ 
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0d7635a9-282a-4c3c-b949-541bf80c0bfd)" hspace="30" >
+
+* Then should look like this
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0d7635a9-282a-4c3c-b949-541bf80c0bfd)" hspace="30" >
 
