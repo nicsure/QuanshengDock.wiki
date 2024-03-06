@@ -151,7 +151,7 @@ But have a LOOK at THIS .... it all works
 * VOX Sensitivity can be controlled in Settings
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0efac558-34b0-45b1-a7ce-b9c6c05904c4)" hspace="30" >
 
-## Microphone level indicator bar
+## Microphone (passthrough) level indicator bar
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d2b3cd47-03f4-4ac7-8a42-0ac40ce8ca2e)" hspace="30" >
 
@@ -159,7 +159,8 @@ But have a LOOK at THIS .... it all works
 
 * Only works with _Passthrough ON_, that's what it takes the data from
 
-* Must be Calibrated by yourself, with _Microphone Boost_ 
+* Must be adjusted yourself, with _Microphone Boost_ 
+   * boosts on passthrough up to 10x amplification
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4ff31e1d-51c7-432f-b15c-a1587ea4a7e9)" hspace="30" >
 
