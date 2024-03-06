@@ -157,7 +157,7 @@ But have a LOOK at THIS .... it all works
 
 * Must be activated in _Settings_
 
-* Only works with _Passthrough ON_, that's what it takes the data from
+* Only works with _Passthrough ON_. That's what it takes the data from
 
 * Must be adjusted yourself, with _Microphone Boost_ 
    * boosts on passthrough up to 10x amplification
