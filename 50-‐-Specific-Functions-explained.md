@@ -153,8 +153,17 @@ But have a LOOK at THIS .... it all works
 
 ## Microphone level indicator bar
 
-* must be activated in _Settings_
-* only works with _Passthrough ON_, that's what it takes the data from
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/d2b3cd47-03f4-4ac7-8a42-0ac40ce8ca2e)" hspace="30" >
+
+* Must be activated in _Settings_
+
+* Only works with _Passthrough ON_, that's what it takes the data from
+
+* Must be calibrated by yourself and should look like this
+
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0d7635a9-282a-4c3c-b949-541bf80c0bfd)" hspace="30" >
+
+
 
 # Features are explained in videos
 
