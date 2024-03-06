@@ -161,7 +161,7 @@ But have a LOOK at THIS .... it all works
 
 * Must be Calibrated by yourself, with _Microphone Boost_ 
 
-<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0d7635a9-282a-4c3c-b949-541bf80c0bfd)" hspace="30" >
+<img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4ff31e1d-51c7-432f-b15c-a1587ea4a7e9)" hspace="30" >
 
 * Then should look like this
 
