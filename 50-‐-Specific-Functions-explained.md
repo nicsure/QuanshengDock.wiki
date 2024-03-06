@@ -151,6 +151,11 @@ But have a LOOK at THIS .... it all works
 * VOX Sensitivity can be controlled in Settings
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0efac558-34b0-45b1-a7ce-b9c6c05904c4)" hspace="30" >
 
+## Microphone level indicator bar
+
+* must be activated in _Settings_
+* only works with _Passthrough ON_, that's what it takes the data from
+
 # Features are explained in videos
 
 The best thing you can do now is [watch this video explaining the XVFO-basics](https://www.youtube.com/watch?v=0osEyeROTGc)
