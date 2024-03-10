@@ -36,7 +36,7 @@ Suggest to [watch this video first](https://www.youtube.com/watch?v=UwTz5wricmY)
 
 and for all actual info see all the demo videos on [Dock-demos at Youtube](https://www.youtube.com/@nicsure/videos) and _`suggest to subscribe there`_
 
-[![NIC- 16-02-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/46382bae-24d7-4b86-a852-b4739e6a0327)](https://www.youtube.com/@nicsure/videos)
+[![Nicsure-videos-dd-10-03-2024](https://github.com/nicsure/QuanshengDock/assets/148579604/da692365-2374-4cba-acb4-e4da05380c1f)](https://www.youtube.com/@nicsure/videos)
 
 # Translations
 
@@ -46,6 +46,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 * [Nederlandse vertaling / Dutch translation](https://github.com/nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
 
 # Disclaimer
+
 This is all a hobby. Also maintaining and updating the Wiki.
 
 Q-Dock is a hobby project. A fun and voluntary job to create great functionality with the radio in combination with your PC.
