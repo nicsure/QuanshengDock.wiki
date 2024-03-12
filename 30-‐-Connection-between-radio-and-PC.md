@@ -156,8 +156,6 @@ See the video (press on picture below)
 
 [<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8f9f7d67-61be-416e-a294-6cb403b9b69f" hspace="40" >](https://www.youtube.com/watch?v=-eXm5xLLJQg)
 
-![QD-adapter  - Testing the first revision PCB](https://github.com/nicsure/QuanshengDock/assets/148579604/8f9f7d67-61be-416e-a294-6cb403b9b69f)
-
 <br>
 
 # Schematic drawing
