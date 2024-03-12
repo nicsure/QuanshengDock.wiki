@@ -111,7 +111,6 @@ This nice board combines all the Y-wiring. _Credits to Paul Bartlett_
 * Left bottum (2x); the _**Programming cable**_
 * Right bottum (2x); the _**External Microphone**_
 
-
 <br>
 
 ## Just for scanning interface
@@ -137,8 +136,8 @@ This cable works pretty well with **js8call** with voice cat control
 
 <br>
 
-## GAIOA - Ghetto All In One Abomination
-It's a combination of easily sourced; off the shelf parts that will function in just the same way as an AIOC but not in such a small elegant package. But seeing as obtaining an AIOC seems tricky, an alternative that anyone can source and build seems like a good compromise.
+## QD-adapter
+It is a combination of being easily available; off-the-shelf parts that will function in exactly the same way as an AIOC, but not in such a small, elegant package. But since obtaining an AIOC seems difficult, an alternative that anyone can buy and build seems like a good compromise. A kind of GAIOA (Ghetto All In One Abomination)
 
 ### Initial schematic
 This is my initial schematic for the GAIOA
