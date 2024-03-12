@@ -176,6 +176,11 @@ When SET (default) NO TX when PTT-button is pressed and MODE is not FM, CW1 or C
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/780c32f4-15ea-4fe7-aef0-ec429c73b91b)" hspace="30" >
 
+## EXIT - wait 5 seconds
+When `EXIT` is pressed, XVFO Q-Dock returns to the main screen (Normal mode).
+The screen does not respond to keys (e.g. PTT) for the first 5 seconds. 
+   * This delay is necessary because the radio and the Q-Dock program must first synchronize the initialization properly.
+   * The delay also occurs when Q-dock is started.
 
 # Features are explained in videos
 
