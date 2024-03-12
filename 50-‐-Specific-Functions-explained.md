@@ -172,6 +172,7 @@ But have a LOOK at THIS .... it all works
 When SET (default) NO TX when PTT-button is pressed and MODE is not FM, CW1 or CW2
    * For testing purposes it is possible to disable this setting. 
    * Radio only can TX in FM-mode
+   * BEWARE when UNSET: Transmitting on AIR-band frequencies is possible
 
 <img width="450" src="https://github.com/nicsure/QuanshengDock/assets/148579604/780c32f4-15ea-4fe7-aef0-ec429c73b91b)" hspace="30" >
 
