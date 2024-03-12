@@ -152,7 +152,7 @@ And here is the mockup of the connections on the radio side jack plugs.
 A mockup of the PC side jacks will be done in short order.
 
 ### Testing the first revision PCB
-See the video (press on picture below)
+* See the video (press on picture below)
 
 [<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8f9f7d67-61be-416e-a294-6cb403b9b69f" hspace="40" >](https://www.youtube.com/watch?v=-eXm5xLLJQg)
 
