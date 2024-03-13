@@ -182,6 +182,13 @@ The screen does not respond to keys (e.g. PTT) for the first 5 seconds.
    * This delay is necessary because the radio and the Q-Dock program must first synchronize the initialization properly.
    * The delay also occurs when Q-dock is started.
 
+## Messenger
+* Select the `Messenger` button and this screen will appear
+
+<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/030d1a8b-55cd-469e-b9ed-6423ff85f6eb)" hspace="30" >
+
+* You can determine the `Callsign` in Settings
+
 # Features are explained in videos
 
 The best thing you can do now is [watch this video explaining the XVFO-basics](https://www.youtube.com/watch?v=0osEyeROTGc)
