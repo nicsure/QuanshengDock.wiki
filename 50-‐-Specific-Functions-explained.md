@@ -185,7 +185,7 @@ The screen does not respond to keys (e.g. PTT) for the first 5 seconds.
 ## Messenger
 * Select the `Messenger` button and this screen will appear
 
-<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/030d1a8b-55cd-469e-b9ed-6423ff85f6eb)" hspace="30" >
+<img width="270" src="https://github.com/nicsure/QuanshengDock/assets/148579604/030d1a8b-55cd-469e-b9ed-6423ff85f6eb)" hspace="30" >
 
 * You can determine the `Callsign` in Settings
 
