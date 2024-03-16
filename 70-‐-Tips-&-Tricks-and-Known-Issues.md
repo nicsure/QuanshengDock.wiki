@@ -47,7 +47,7 @@ Solution is to STOP the communication
 # Chirp incompatibility
 > [!NOTE]
 >This project does NOT work with actual version CHIRP.
->There is a cause and reason for the Chirp-mismatch. 
+>There is a [cause](https://github.com/egzumer/uvk5-chirp-driver/releases/tag/v1.0) and reason for the Chirp-mismatch. 
 >
 > **But that's not up to this project**
 
