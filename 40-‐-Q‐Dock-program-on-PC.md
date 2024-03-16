@@ -54,6 +54,7 @@ Select Settings - Left below =>
 - `Q` toggle sQuelch open
 - `W` scan up
 - `Numbers` entering memory channel or VFO-frequency
+- `F12` toggle Passthrough bar
 - `ENTER` activate Menu
 
 # Run QD from remote PC
