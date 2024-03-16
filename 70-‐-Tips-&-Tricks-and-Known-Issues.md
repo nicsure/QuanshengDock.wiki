@@ -36,7 +36,7 @@ Basically, software PTT only. That's just a physical limitation of the radio its
 
 # Chirp does not work
 
-This is caused by [Radio control](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC#radio-control) communication between radio and PC via the programming interface.
+This is caused by [Radio control](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC#radio-control) communication between radio and PC via the programming interface
 
 Solution is to STOP the communication
 
@@ -46,8 +46,8 @@ Solution is to STOP the communication
 
 # Chirp incompatibility
 > [!NOTE]
->This project does NOT work with actual version CHIRP.
->There is a [cause](https://github.com/egzumer/uvk5-chirp-driver/releases/tag/v1.0) and reason for the Chirp-mismatch. 
+>This project does NOT work with actual version CHIRP
+>There is a [cause](https://github.com/egzumer/uvk5-chirp-driver/releases/tag/v1.0) and reason for the Chirp-mismatch
 >
 > **But that's not up to this project**
 
