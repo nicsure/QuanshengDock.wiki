@@ -44,6 +44,17 @@ Solution is to STOP the communication
    * Now Chirp can be used.
    * When ready, switch **ON** 60.`remote` or _**Power-Off** and -**On**_ (`Remote` is default ON after power-up)
 
+# Chirp incompatibility
+> [!NOTE]
+>This project does NOT work with actual version CHIRP.
+>There is a cause and reason for the Chirp-mismatch. 
+>
+> **But that's not up to this project**
+
+There are 2 workarounds
+* Temporarily use different firmware on your radio that matches the Chirp and adjust your channels
+* [Use an earlier version of Chirp PY driver in Developer mode](https://github.com/egzumer/uvk5-chirp-driver/releases/tag/v0.8.1)
+
 <br>
 
 # Suggest to use an external antenna
