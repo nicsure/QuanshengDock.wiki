@@ -72,7 +72,7 @@ There are 2 workarounds
 
 <br>
 
-* extra option is to extend that to PL256 with is adapter
+* extra option is to extend that to PL256 with this adapter
 
 <img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6af4e626-8f83-48a7-82e3-5b30c2bfc3d3" hspace="40" >
 
