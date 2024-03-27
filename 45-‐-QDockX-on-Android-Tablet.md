@@ -1,7 +1,7 @@
 **QDockX** is an application like the main screen of **Q-Dock**. QDockX runs on Android 
 
 # Demo Video
-First watch this video (press picture) and ENJOY ...
+First watch this video (_press picture_) and ENJOY ...
 
 [<img width="700" src="https://github.com/nicsure/QuanshengDock/assets/148579604/dbb11fff-e4a6-4899-94ef-159a7b339d13" hspace="40" >](https://www.youtube.com/shorts/2LZQVncwPtY)
 
