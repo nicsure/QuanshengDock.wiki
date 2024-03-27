@@ -13,8 +13,7 @@ First watch this video (press picture) and ENJOY ...
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/ee8dcbb4-8b10-4d79-b209-24b83773eb84" hspace="30" >
 
-> [!NOTE] 
-> Change IP-adress of `QDNH HOST` to PC-server where QDNH is running
+> * Change IP-adress of `QDNH HOST` to PC-server where QDNH is running
 
 # TX- and RX-screen
 
