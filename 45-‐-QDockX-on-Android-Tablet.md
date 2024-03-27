@@ -42,5 +42,11 @@ The Android APK for QDockX is available in the latest release section. You will 
 >
 > This is a virtual Andoid environment that run on a Windows Operating system.
 
+<br>
+
+# Running QDNH on a PC
+
+Read here [QD Network Host (QDNH)](https://github.com/nicsure/QuanshengDock/wiki/60-%E2%80%90-Integrating-QD-with-other-programs#network-host-for-qd---qdnh) how2 configurate QDNH running on PC, that is attached to the radio
+
 
 
