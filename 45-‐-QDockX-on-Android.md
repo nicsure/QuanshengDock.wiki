@@ -27,6 +27,29 @@ First watch this video (_press picture_) and ENJOY ...
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c71b541-cec8-46c2-971e-ad8b4158e08c" hspace="30" >
 
+# Status leds
+
+<img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/fc5233f1-e1d5-4966-911d-682e49532de1" hspace="30" >
+
+> 
+> Status of **QDNH**-communication (**Top**) 
+
+* `Green` = Connection Okay
+* `Orange` = Connecting
+* `Magenta` = Authenticating
+* `Yellow` - Error during authentication
+* `Red` = Connection to server Lost
+* `Blue` = Server didn't respond (likely not a QDNH server)
+
+>
+> Status of **Radio** (**Bottum**)
+* `Blue` = Standby
+* `LightGreen` = Receiving
+* `Red` = TX / PTT active
+* `Black` = Status unknown
+
+<br>
+
 # Program
 
 The Android APK for QDockX is available in the latest release section. You will NOT find this on the Play Store. Publishing and maintaining an App on the store is a nightmare. So it's distributed as an APK. In order to install it you have to enable installation of unknown apps on your device.
