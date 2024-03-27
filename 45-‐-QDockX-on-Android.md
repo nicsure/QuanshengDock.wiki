@@ -5,6 +5,7 @@
 * The application looks like the main screen of **Q-Dock** 
 * QDockX runs (only) on Android 
 
+<br>
 
 # Demo Video
 First watch this video (_press picture_) and ENJOY ...
