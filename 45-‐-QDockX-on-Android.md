@@ -1,8 +1,15 @@
 <img align="right" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e1ade641-a041-4d32-ada7-6c604df0f8db">
 
+<br>
+
+<br>
+
+<br>
+
 **QDockX** is similar application to Quansheng Dock only aimed at _portable devices_ designed specifically to operate with QDNH.
 
-* The application looks like the main screen of **Q-Dock** 
+* The application looks like the Main screen of **Q-Dock** 
+
 * QDockX runs (only) on Android 
 
 <br>
