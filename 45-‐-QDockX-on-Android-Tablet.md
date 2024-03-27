@@ -38,7 +38,8 @@ The Android APK for QDockX is available in the latest release section. You will 
 <br> 
 
 > [!TIP]
-> If you would like to test QDockX. Install [BlueStacks](https://www.bluestacks.com/) on your PC. This is a virtual Andoid environment that run on a Windows Operating system
+> If you would like to test QDockX. Install [BlueStacks](https://www.bluestacks.com/) on your PC
+> This is a virtual Andoid environment that run on a Windows Operating system
 
 
 
