@@ -29,7 +29,7 @@ First watch this video (_press picture_) and ENJOY ...
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/687a23d7-21d2-4bd4-bed1-1b6bedab892f" hspace="30" >
 
-# Pressing F of Menu 
+# Pressing F or Menu 
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c71b541-cec8-46c2-971e-ad8b4158e08c" hspace="30" >
 
