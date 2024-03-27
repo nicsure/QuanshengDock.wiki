@@ -1,4 +1,4 @@
-**QDockX** is similar application to Quansheng Dock only aimed at portable devices designed specifically to operate with QDNH.
+**QDockX** is similar application to Quansheng Dock only aimed at _portable devices_ designed specifically to operate with QDNH.
 
 * The application looks like the main screen of **Q-Dock** 
 * QDockX runs (only) on Android 
