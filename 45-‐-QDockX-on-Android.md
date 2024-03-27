@@ -57,12 +57,12 @@ At top left of the control panel are two _status leds_
 * `Magenta` = Authenticating or Occupied by another connection
 * `Yellow` - Error during authentication
 * `Red` = Connection to server Lost
-* `Blue` = Server didn't respond (likely not a QDNH server)
+* `Light Blue` = Server didn't respond (likely not a QDNH server)
 
 >
 > Status of **Radio** (**Bottum**)
 * `Blue` = Standby
-* `LightGreen` = Receiving
+* `Light Green` = Receiving
 * `Red` = TX / PTT active
 * `Black` = Status unknown
 
