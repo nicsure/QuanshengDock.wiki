@@ -1,4 +1,8 @@
-**QDockX** is an application like the main screen of **Q-Dock**. QDockX runs on Android 
+**QDockX** is similar application to Quansheng Dock only aimed at portable devices designed specifically to operate with QDNH.
+
+* The application looks like the main screen of **Q-Dock** 
+* QDockX runs (only) on Android 
+
 
 # Demo Video
 First watch this video (_press picture_) and ENJOY ...
@@ -22,3 +26,14 @@ First watch this video (_press picture_) and ENJOY ...
 # Pressing F of Menu 
 
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/1c71b541-cec8-46c2-971e-ad8b4158e08c" hspace="30" >
+
+# Program
+
+The Android APK for QDockX is available in the latest release section. You will NOT find this on the Play Store. Publishing and maintaining an App on the store is a nightmare. So it's distributed as an APK. In order to install it you have to enable installation of unknown apps on your device.
+
+* [APK-file of QDockX-releases](https://github.com/nicsure/QDNH/releases)
+
+* [Readme instructions](https://github.com/nicsure/QDNH#qdockx)
+
+
+
