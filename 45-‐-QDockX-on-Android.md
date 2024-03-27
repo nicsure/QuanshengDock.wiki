@@ -1,4 +1,4 @@
-<img align="right" width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e1ade641-a041-4d32-ada7-6c604df0f8db">
+<img align="right" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e1ade641-a041-4d32-ada7-6c604df0f8db">
 
 **QDockX** is similar application to Quansheng Dock only aimed at _portable devices_ designed specifically to operate with QDNH.
 
