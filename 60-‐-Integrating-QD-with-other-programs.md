@@ -47,9 +47,13 @@ When QDNH is started the screen shows the set of parameters that can be _selecte
   * `O n` - Change output audio device number
   * `S n` - Change serial port device number
   * `N port` - Change network port(s). The ports used are sequential, so if you enter "N 12345" you'd set ports 12345 & 12346. Basically you just enter the first port and the second one is always +1
+  * `G language` - Change language
   * `P newpassword` - Set login password
   * `P none` - Clear login password
+  * `P none' - Clear login password
   * `L milliseconds` - Set audio latency
+  * `M all|audio|serial` - Set operation mode
+   * `R`- Refesh devices
   * `Q` - Quit program
 
 ### QD-settings
