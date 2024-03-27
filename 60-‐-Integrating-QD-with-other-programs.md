@@ -50,7 +50,6 @@ When QDNH is started the screen shows the set of parameters that can be _selecte
   * `G language` - Change language
   * `P newpassword` - Set login password
   * `P none` - Clear login password
-  * `P none' - Clear login password
   * `L milliseconds` - Set audio latency
   * `M all|audio|serial` - Set operation mode
    * `R`- Refesh devices
