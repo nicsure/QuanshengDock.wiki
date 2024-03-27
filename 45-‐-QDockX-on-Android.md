@@ -22,6 +22,7 @@ First watch this video (_press picture_) and ENJOY ...
 > Tip:
 > * LCD Background #2D2D2c is `Orange`
 > * LCD Foreground #FFA23B is `Grey`
+>
 > Guess what I did to get an inverted screen ;-)
 
 # TX- and RX-screen
