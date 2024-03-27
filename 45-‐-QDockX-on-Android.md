@@ -18,6 +18,10 @@ First watch this video (_press picture_) and ENJOY ...
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/ee8dcbb4-8b10-4d79-b209-24b83773eb84" hspace="30" >
 
 > * Change IP-adress of `QDNH HOST` to PC-server where QDNH is running
+> 
+> Tip:
+> * LCD Background #2D2D2c is `Orange`
+> * LCD Foreground #FFA23B is `Grey`
 
 # TX- and RX-screen
 
