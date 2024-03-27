@@ -6,7 +6,11 @@ You will need to program the radio with the accompanying firmware found [here ](
 
 > [!NOTE] 
 > - To free space for Q-Dock the _**Spectrum analyzer**_ _is removed_ from the firmware
+> 
+> - Press the programming cable _firmly_ into the radio. This is an example where this is NOT the case
+>
 
+<img width="350" src="https://github.com/nicsure/QuanshengDock/assets/148579604/0d8cc503-1c6d-4576-9925-4a90d4b3ada0" hspace="40" >
 
 *******************************
 
