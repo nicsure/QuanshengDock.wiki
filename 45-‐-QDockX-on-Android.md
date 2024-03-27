@@ -29,6 +29,8 @@ First watch this video (_press picture_) and ENJOY ...
 
 # Status leds
 
+At top left of the control panel are two _status leds_
+
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/fc5233f1-e1d5-4966-911d-682e49532de1" hspace="30" >
 
 > 
