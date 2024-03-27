@@ -76,7 +76,7 @@ The Android APK for QDockX is available in the latest release section. You will 
 * Also remember to grant the permissions (microphone) so the app will be able to transmit audio. 
 * You don't have to grant file access, that's just there because of the language export function that's not yet implemented.
 
-<img align="right" width="200" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3156689d-bdf5-400d-a253-f59544a51f36">
+<img align="right" width="150" src="https://github.com/nicsure/QuanshengDock/assets/148579604/3156689d-bdf5-400d-a253-f59544a51f36">
 
 * [APK-file of QDockX-releases](https://github.com/nicsure/QDNH/releases)
 
