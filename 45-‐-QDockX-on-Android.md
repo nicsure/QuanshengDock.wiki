@@ -6,7 +6,7 @@
 
 <br>
 
-**QDockX** is similar application to Quansheng Dock only aimed at _portable devices_ designed specifically to operate with QDNH.
+**QDockX** is similar application to Quansheng Dock only aimed at _portable devices_ designed specifically to operate with QDNH
 
 * The application looks like the Main screen of **Q-Dock** 
 
@@ -70,7 +70,7 @@ At top left of the control panel are two _status leds_
 
 # Program
 
-The Android APK for QDockX is available in the latest release section. You will NOT find this on the Play Store. Publishing and maintaining an App on the store is a nightmare. So it's distributed as an APK. In order to install it you have to enable installation of unknown apps on your device.
+The Android APK for QDockX is available in the latest release section. You will NOT find this on the Play Store. Publishing and maintaining an App on the store is a nightmare. So it's distributed as an APK. In order to install it you have to enable installation of unknown apps on your device
 
 * [APK-file of QDockX-releases](https://github.com/nicsure/QDNH/releases)
 
@@ -79,9 +79,9 @@ The Android APK for QDockX is available in the latest release section. You will 
 <br> 
 
 > [!TIP]
-> If you would like to test QDockX. Install [BlueStacks](https://www.bluestacks.com/) on your PC.
+> If you would like to test QDockX. Install [BlueStacks](https://www.bluestacks.com/) on your PC
 >
-> This is a virtual Andoid environment that run on a Windows Operating system.
+> This is a virtual Andoid environment that run on a Windows Operating system
 
 <br>
 
