@@ -44,7 +44,7 @@ At top left of the control panel are two _status leds_
 
 * `Green` = Connection Okay
 * `Orange` = Connecting
-* `Magenta` = Authenticating
+* `Magenta` = Authenticating or Occupied by another connection
 * `Yellow` - Error during authentication
 * `Red` = Connection to server Lost
 * `Blue` = Server didn't respond (likely not a QDNH server)
