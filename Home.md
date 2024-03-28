@@ -42,13 +42,9 @@ and for all actual info see all the demo videos on [Dock-demos at Youtube](https
 
 The Wiki can be translated into other languages using Google translate. Two languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
-* [POLSKIE TŁUMACZENIE / Polish translation](https://github.com/nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
-* [Nederlandse vertaling / Dutch translation](https://github.com/nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
-
 * [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
 * [Traduzione italiana / Italian translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it&_x_tr_pto=wapp)
-
 
 # Disclaimer
 
