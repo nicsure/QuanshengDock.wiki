@@ -38,3 +38,12 @@ More info on page [30 - Connection-between-radio-and-PC](https://github.com/nics
 * AIOC cable; provides the combined function of programming cable and sound card in one.
 * Bluetooth
 
+# Architecture of QDock components
+
+Here the total Architecture of QDock and possibilities
+
+To get **QDock** on PC or **QDockX** on Android working, you need components from the project
+
+<img width="700" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e8eaafe3-4fe2-490e-9fe9-eb655f46a1d5" hspace="40" >
+
+
