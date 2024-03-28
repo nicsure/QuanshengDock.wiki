@@ -35,7 +35,7 @@ More info on page [30 - Connection-between-radio-and-PC](https://github.com/nics
 
 Here the total Architecture of QDock and possibilities
 
-To get **QDock** (on PC) or **QDockX** (on Android) working, you need components from the project
+To get **QDock** (on Win1x-PC) or **QDockX** (on Android) working, you need components from the project
 
 <img width="700" src="https://github.com/nicsure/QuanshengDock/assets/148579604/e8eaafe3-4fe2-490e-9fe9-eb655f46a1d5" hspace="40" >
 
