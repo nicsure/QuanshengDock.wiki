@@ -31,13 +31,6 @@ In parallel, the Microphone and Speaker are connected to the PC (as Line-In and 
 
 More info on page [30 - Connection-between-radio-and-PC](https://github.com/nicsure/QuanshengDock/wiki/30-%E2%80%90-Connection-between-radio-and-PC)
 
-# Options for connectivity that are being investigated
-
-* Alternative wiring suggestions
-* Better HF shielding of Y-cable
-* AIOC cable; provides the combined function of programming cable and sound card in one.
-* Bluetooth
-
 # Architecture of QDock components
 
 Here the total Architecture of QDock and possibilities
