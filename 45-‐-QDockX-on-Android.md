@@ -64,7 +64,7 @@ At top left of the control panel are two _status leds_
 * `Blue` = Standby
 * `Light Green` = Receiving
 * `Red` = TX / PTT active
-* `Black` = Status unknown
+* `Black` = Power Save
 
 <br>
 
