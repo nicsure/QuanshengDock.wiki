@@ -28,6 +28,7 @@ First watch this video (_press picture_) and ENJOY ...
 <img width="650" src="https://github.com/nicsure/QuanshengDock/assets/148579604/ee8dcbb4-8b10-4d79-b209-24b83773eb84" hspace="30" >
 
 > * Change IP-adress of `QDNH HOST` to PC-server where QDNH is running
+> * After adjusting the configuration, the _**app must be restarted**_ manually to take effect
 > 
 > Tip:
 > * LCD Background #2D2D2c is `Orange`
