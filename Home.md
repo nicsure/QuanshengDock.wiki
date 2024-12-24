@@ -64,4 +64,6 @@ And the sources, documentation, etc. have limitations.
 The radio also has limitations (that's why it costs so little), but with creativity you can create a lot of beautiful things.
 Sometimes things cannot be better, or it is not yet clear how things can be done differently.
 
-_**We ENJOY and SHARE this hobby**_
+_**We ENJOY and SHARE this hobby**_ 
+
+Greetings _**Nicsure**_ and _**Erik**_
