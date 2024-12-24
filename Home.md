@@ -45,7 +45,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 * [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
 * [Traduzione italiana / Italian translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it&_x_tr_pto=wapp)
-* [Traduction française / French translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=fr&_x_tr_pto=wapp)
+* [Traduction française / French translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp)
 
 # Disclaimer
 
