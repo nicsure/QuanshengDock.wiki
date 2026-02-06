@@ -47,7 +47,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 * [Traduzione italiana / Italian translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it&_x_tr_pto=wapp)
 * [Traduction française / French translation](https://github-com.translate.goog//nicsure/QuanshengDock/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp)
 
-You can also just press this translate button=> [**Translate 🌐**](https://translate.google.com/translate?sl=auto&u=https://github.com/nicsure/QuanshengDock/wiki/)
+You can also just press this translate button => [**Translate 🌐**](https://translate.google.com/translate?sl=auto&u=https://github.com/nicsure/QuanshengDock/wiki/)
 
 # Disclaimer
 
